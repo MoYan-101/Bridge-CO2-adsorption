@@ -55,7 +55,7 @@ Full outputs are written to `results/reproduced/`. The run is computationally
 intensive. Strict BMS also requires the separately obtained, pinned
 `machine-scientist` backend described in `THIRD_PARTY_NOTICES.md`.
 
-## Citation and licenses
+## Licenses
 
-Before public release, update `CITATION.cff`, `LICENSE`, and `DATA_LICENSE.md` with
-the final authors, DOI, repository URL, and approved reuse terms.
+The code is released under the MIT License. The dataset remains all rights
+reserved; see `DATA_LICENSE.md`.
