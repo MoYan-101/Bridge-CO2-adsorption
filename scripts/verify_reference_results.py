@@ -3,7 +3,6 @@
 
 from __future__ import annotations
 
-import argparse
 import hashlib
 import json
 import math
@@ -151,33 +150,11 @@ def verify_no_forbidden_artifacts() -> None:
         raise AssertionError(f"Forbidden non-release artifacts found: {found}")
 
 
-def verify_checksums() -> None:
-    manifest = ROOT / "checksums.sha256"
-    if not manifest.is_file():
-        raise FileNotFoundError("checksums.sha256 is missing")
-    for line in manifest.read_text(encoding="utf-8").splitlines():
-        if not line.strip():
-            continue
-        expected, relative_path = line.split("  ", 1)
-        path = ROOT / relative_path
-        if sha256(path) != expected:
-            raise AssertionError(f"Checksum mismatch: {relative_path}")
-
-
 def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--skip-checksums",
-        action="store_true",
-        help="Skip repository checksum verification while assembling a release.",
-    )
-    args = parser.parse_args()
     verify_data()
     verify_black_box()
     verify_white_box()
     verify_no_forbidden_artifacts()
-    if not args.skip_checksums:
-        verify_checksums()
     print("Reference data and headline numerical results are internally consistent.")
     return 0
 

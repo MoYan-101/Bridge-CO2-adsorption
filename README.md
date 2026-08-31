@@ -39,7 +39,7 @@ python -m pip install -r requirements.txt
 
 ## Reproduction
 
-Check the dataset, folds, checksums, and frozen headline results without training:
+Check the dataset, folds, and frozen headline results without training:
 
 ```bash
 bash scripts/reproduce_fast.sh
