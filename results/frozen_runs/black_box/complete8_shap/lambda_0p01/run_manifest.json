@@ -1,0 +1,109 @@
+{
+  "additivity_atol": 2e-05,
+  "artifacts": [
+    "fold_audit.csv",
+    "fold_importance.csv",
+    "global_importance.csv",
+    "oof_shap_predictions.csv",
+    "oof_shap_values_long.csv",
+    "run_manifest.json"
+  ],
+  "available_outer_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "background_rows": 50,
+  "completed": true,
+  "cross_model_comparison_warning": "Tree, Deep, Kernel, and linear explainers use different baseline definitions; compare importance within a model/profile, not absolute SHAP magnitudes between model families.",
+  "data_audit": {
+    "aggregate_duplicate_inputs": false,
+    "chemistry_missing_rows": {
+      "C (%)": 534,
+      "N (%)": 590,
+      "O (%)": 530
+    },
+    "chemistry_sum_above_100_01_rows": 4,
+    "chemistry_sum_max": 103.09,
+    "chemistry_values_outside_0_100": 0,
+    "complete_material_keys": 147,
+    "complete_papers": 34,
+    "complete_record_order_sha256": "5166e2c0326a93c5c22785807495625e14cc5f460f048710435eaa705be3da07",
+    "complete_rows": 295,
+    "core_material_keys": 421,
+    "core_papers": 68,
+    "core_record_order_sha256": "23fd9b707d1817c5de31e03df51732a9f567ef3b58ee614c7f1703b1ab877ac1",
+    "core_rows": 906,
+    "missing_patterns_C_O_N_1_is_missing": {
+      "000": 295,
+      "001": 61,
+      "010": 16,
+      "101": 20,
+      "110": 5,
+      "111": 509
+    },
+    "partial_chemistry_rows": 102,
+    "selection": "analysis_tier == 'homogeneous_core'",
+    "source_path": "data/co2_adsorption.csv",
+    "source_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070"
+  },
+  "eligible_outer_test_model_profile_rows": 295,
+  "executable": "python",
+  "expected_explained_model_profile_rows": 295,
+  "explained_model_profile_rows": 295,
+  "explained_records": 295,
+  "finished_at": "2026-08-04T13:09:05.253097+09:00",
+  "fold_best_params_sha256": "87bc90d87137e202eec31958f3c27518b0d781fc659f536cfb86347768c232bc",
+  "fold_registry_sha256": "a2513fc04e4c91f145d0f3493276c8eb9985809a238db905ef604bab75e76a41",
+  "full_oof_coverage": true,
+  "importance_weighting": "paper-macro mean absolute SHAP",
+  "kernel_nsamples": 200,
+  "long_shap_rows": 2360,
+  "max_test_rows_per_fold": 0,
+  "maximum_refit_prediction_abs_diff": 1.7763568394002505e-15,
+  "maximum_shap_additivity_abs_error_standardized": 7.521593943238258e-07,
+  "models": [
+    "ANN"
+  ],
+  "oof_predictions_sha256": "f326d76106fde504318c15162d41b70469458d70eaaebf7e5d11e6ab4ca5ca98",
+  "outer_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "package_versions": {
+    "catboost": "1.2.10",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.0",
+    "shap": "0.49.1",
+    "torch": "2.13.0",
+    "xgboost": "3.2.0"
+  },
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "prediction_atol": 1e-08,
+  "profiles": [
+    "complete8"
+  ],
+  "python": "3.11.15 (main, Jun 23 2026, 15:46:51) [Clang 22.1.3 ]",
+  "release_metadata_note": "Workstation paths were rewritten after the run; SHAP values and predictions were not modified.",
+  "release_runner": {
+    "path": "regression_fitting/paired_chemistry_shap.py",
+    "sha256": "a19b78c6e717b53ad468635d98befde1ba63cc4ba89d5e1900b0f1da055d955f"
+  },
+  "scope": "refit outer-training papers; explain outer-test rows only",
+  "seed": 20260711,
+  "shap_output_scales": [
+    "standardized log1p(q)",
+    "log1p(q)"
+  ],
+  "source_run": "results/frozen_runs/black_box/complete8/lambda_0p01",
+  "source_run_manifest_sha256": "29dfeb937151e7fcd60ab04d50e450360cf4a420fec7bc8a02b73e0b3db4085e",
+  "source_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070",
+  "started_at": "2026-08-04T13:08:52.648679+09:00",
+  "threads": 1
+}

@@ -1,0 +1,125 @@
+{
+  "input": {
+    "fold_registry": "results/frozen_runs/black_box/folds/article_outer_folds.csv",
+    "fold_registry_sha256": "a2513fc04e4c91f145d0f3493276c8eb9985809a238db905ef604bab75e76a41",
+    "records": "data/co2_adsorption.csv",
+    "records_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070"
+  },
+  "outputs": {
+    "classical_vs_corrected_oof_data.csv": {
+      "bytes": 120761,
+      "sha256": "943f52282bf36250d81db419cf2e665220592742bec2b28dc6281412ccea1d08"
+    },
+    "classical_vs_corrected_paper_errors.csv": {
+      "bytes": 3142,
+      "sha256": "541be2b8e8c2e27b39e0ccfc85c3318a461c802c13d7292517bf886549d765b0"
+    },
+    "classical_vs_corrected_residual_bins.csv": {
+      "bytes": 1515,
+      "sha256": "a07dd8d2496e5b6b77655023ff6b6416cfefaa59707d38f90e3dc403fb5a0dfd"
+    },
+    "classical_vs_corrected_residual_slopes.csv": {
+      "bytes": 335,
+      "sha256": "41f7b3e0203996dd5eaf48fe0f50b65886c216d70a65ede706e5569ccd5004bf"
+    },
+    "descriptor_decision.json": {
+      "bytes": 8678,
+      "sha256": "24b97af6a7f1ef9a92344210eb3c11294818d8a3c1fbbc937ad83be3a76da4f4"
+    },
+    "equation.json": {
+      "bytes": 951,
+      "sha256": "29b567210add5f243630ca4aa109562235c92875f5eb48bacb931eeee99db8f0"
+    },
+    "estimator_loss_sensitivity.csv": {
+      "bytes": 1124,
+      "sha256": "a30c15bdc6528abb28a647bcab3f8d406b7ab6b5e3de39094e4bc6eda42cf54b"
+    },
+    "fold_parameters.csv": {
+      "bytes": 9883,
+      "sha256": "45f8a484492695eb09a646d72cd13697bf9b132bf2241c236ca977cb587ee91b"
+    },
+    "model_metrics.csv": {
+      "bytes": 3338,
+      "sha256": "a39b80681956ca1aade7ba4f6c100708b2643b2e8b95e3a57c6741c8f76e7f83"
+    },
+    "nested_descriptor_selection.csv": {
+      "bytes": 2286,
+      "sha256": "f8ec540963876c71143cdc359ecf6c24e35bb6b2309f650495d93d9c1070b263"
+    },
+    "nested_ml_selection.csv": {
+      "bytes": 880,
+      "sha256": "76494a2b458d1104fabfc88d5f74164cd7de62ed1508125ec0e146c7e8880fa0"
+    },
+    "paired_model_comparisons.csv": {
+      "bytes": 1830,
+      "sha256": "45528338e6c61a997c772177f8e1c48c5e0f873638c18f3e110218d51650c342"
+    },
+    "paper_fold_registry.csv": {
+      "bytes": 5225,
+      "sha256": "a2513fc04e4c91f145d0f3493276c8eb9985809a238db905ef604bab75e76a41"
+    },
+    "paper_grouped_oof_predictions.csv": {
+      "bytes": 1375647,
+      "sha256": "2dac721850c47387092f5f6d12200f53630fef0e39a297833e5636c03df9587b"
+    },
+    "parameter_bootstrap.csv": {
+      "bytes": 194826,
+      "sha256": "5c9e950a65d47ede323199cacb159784c3c664dfee6c05fd6a5b8bc5273cae21"
+    },
+    "parameter_bootstrap_summary.csv": {
+      "bytes": 827,
+      "sha256": "9c694c18590ce3f4e1e34b7beb9f52430f8d867681e2f5d6e9aea5f25a5ba37f"
+    },
+    "precursor_family_transfer.csv": {
+      "bytes": 2507,
+      "sha256": "f6d422aa58b7012365c6d2d0ca297f2e7a13acfd9ac266d881bd7a05c7b9ab52"
+    },
+    "regime_metrics.csv": {
+      "bytes": 2615,
+      "sha256": "d793ec3c6c5718799348a929a8ee70651e6fc4edc04e5f9d7ac3d23135ac89ef"
+    },
+    "repeated_group_holdouts.csv": {
+      "bytes": 2252,
+      "sha256": "41ddbd822badbf5a1cd39946c39408747fe0e482ab1659d526ad24c1e753371e"
+    },
+    "saturation_identifiability.csv": {
+      "bytes": 607,
+      "sha256": "ea42c36c618c351de1d332c56f30e59dee052640157e97c5034eb0491229d2bb"
+    },
+    "sbet_correction_factor_curve.csv": {
+      "bytes": 24495,
+      "sha256": "273623e0dc917e6d27813b4a344dde0d5a237e7106adcfed342da157ef9a82cb"
+    },
+    "summary.md": {
+      "bytes": 19643,
+      "sha256": "ec7bacdac7cca9c474b5ef81193ad1b0a23e934b8ad0d6e6406d2b0c2c906af3"
+    },
+    "temperature_nested_baseline_predictions.csv": {
+      "bytes": 15844,
+      "sha256": "8fa690b53c11db633a49e2a793054f4d69c9fc5e8b44d40fee02d42ef7d89842"
+    },
+    "temperature_transfer_predictions.csv": {
+      "bytes": 12419,
+      "sha256": "19a036d6e1f8ea334fa8b0189ecd374204f62855c77a91b86e8ffa194984eb79"
+    },
+    "temperature_transfer_summary.json": {
+      "bytes": 2300,
+      "sha256": "a699f65243a80fb1544a0e5ff029ee304aab2fb1cc1453d369ba4095224825f2"
+    },
+    "temporal_transfer.csv": {
+      "bytes": 1294,
+      "sha256": "e338d0c42c22f699d38ea4a832786ff197fd2fcd276bb580a969cf819d2871f7"
+    },
+    "within_paper_descriptor_reversals.csv": {
+      "bytes": 433,
+      "sha256": "2161bb07ed10de883da8ffafc0290599df58e2c436d4754a243d584b8f64e02a"
+    }
+  },
+  "provenance_boundary": "These active numerical tables came from the legacy publication-analysis snapshot, which was recorded from a dirty worktree. They are included for transparent paper reproduction, not represented as a newly frozen rerun.",
+  "release_code": {
+    "path": "symbolic_bms_search/generalized_freundlich_analysis.py",
+    "sha256": "474afc51e4ca65305d6068ac8b84b833d1e4224346c1f8bd63cea4f1cd5e6c36"
+  },
+  "run_kind": "article_held_out_descriptor_corrected_freundlich",
+  "status": "reference_snapshot"
+}

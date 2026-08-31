@@ -1,0 +1,227 @@
+{
+  "claim_status": "TRANSFERABLE_EMPIRICAL_SCALING_SUPPORTED",
+  "descriptor_corrected_freundlich_supported": true,
+  "transferable_empirical_scaling_supported": true,
+  "universal_scaling_within_audited_domain_supported": false,
+  "freundlich_equation_correction_supported": true,
+  "universal_monotonic_material_ranking_supported": false,
+  "unconditional_universal_law_supported": false,
+  "global_langmuir_hill_saturation_mechanism_identified": false,
+  "recommended_claim": "A compact dimensionless SBET term improves paper-held-out generalized-Freundlich predictions over a condition-only baseline across the observed porous-carbon literature corpus.",
+  "equation": "q = q_ref*(S_BET/(1000 m2 g-1))^alpha*(P/(1 bar))^n*exp[c_T*(1000 K)*(1/T-1/(298.15 K))]",
+  "paper_macro_rmse": 1.3841706907194682,
+  "condition_only_paper_macro_rmse": 1.6839459206406124,
+  "relative_paper_macro_improvement": 0.17801951134339444,
+  "broad_sensitivity_relative_improvement": 0.21665320284550638,
+  "paired_delta_ci": [
+    -0.46286226789288965,
+    -0.15786117203861788
+  ],
+  "nested_ml_paper_macro_rmse": 1.5136293453610952,
+  "dcf_minus_nested_ml_delta_ci": [
+    -0.35186691871310516,
+    0.06250617844119769
+  ],
+  "nested_ml_noninferiority_margin": 0.15136293453610952,
+  "hill_noninferiority_margin": 0.1387347306977409,
+  "secondary_checks_not_used_to_define_primary_claim": {
+    "dcf_hill_10pct_noninferiority": true,
+    "dcf_nested_ml_10pct_noninferiority": true,
+    "core_broad_alpha_bootstrap_intervals_overlap": true,
+    "temperature_factor_improves_no_change_by_50pct": true,
+    "temperature_factor_paired_ci_improves_no_change": true,
+    "temperature_factor_nested_ml_10pct_noninferiority": false
+  },
+  "sbet_inner_selection_fraction": 1.0,
+  "sbet_broad_inner_selection_fraction": 1.0,
+  "repeated_holdout_positive_fraction": 0.9666666666666667,
+  "repeated_holdout_median_improvement": 0.17337356410317561,
+  "temporal_tests_positive_fraction": 1.0,
+  "family_tests_positive_fraction": 0.875,
+  "known_family_exception": [
+    "lignin/lignosulfonate"
+  ],
+  "core_broad_relative_coefficient_shifts": {
+    "alpha_sbet": 0.342158125606423,
+    "n_pressure": 0.015544087526014204,
+    "c_temperature": 0.020669309006589087
+  },
+  "core_alpha_sbet_ci": [
+    0.1814231121060702,
+    0.3337772182144163
+  ],
+  "broad_alpha_sbet_ci": [
+    0.23052899679171948,
+    0.44837155122611433
+  ],
+  "unit_invariance_max_abs_error": 0.0,
+  "temperature_transfer": {
+    "pairs": 198,
+    "papers": 28,
+    "paper_median_log_ratio": 0.3795520787440869,
+    "paper_median_log_ratio_ci": [
+      0.3606212522845208,
+      0.41049027603491506
+    ],
+    "paper_robust_q273_over_q298_factor": 1.4616297477541254,
+    "factor_ci": [
+      1.434220150390793,
+      1.507556722888818
+    ],
+    "leave_one_paper_out_factor_paper_macro_rmse": 0.5308010538626592,
+    "no_temperature_transfer_paper_macro_rmse": 1.6488083686069495,
+    "paper_macro_rmse_delta": -1.11800731474429,
+    "paper_macro_rmse_delta_ci": [
+      -1.2942000292856333,
+      -0.9330812039871906
+    ],
+    "relative_improvement": 0.6780698934036076,
+    "nested_black_box_comparison": {
+      "rows": 198,
+      "papers": 28,
+      "outer_folds": 5,
+      "factor_paper_macro_rmse": 0.5144118427327137,
+      "nested_black_box_paper_macro_rmse": 0.5214362749468233,
+      "factor_minus_nested_black_box_delta": -0.007024432214109533,
+      "factor_minus_nested_black_box_delta_ci": [
+        -0.06610623204966787,
+        0.05880987389649874
+      ],
+      "noninferiority_margin_10pct": 0.052143627494682335,
+      "factor_noninferior_to_nested_black_box": false,
+      "selections": [
+        {
+          "outer_fold": 1,
+          "selected_baseline": "affine",
+          "selected_inner_paper_macro_rmse": 0.5841228434546193,
+          "transfer_factor": 1.4616297477541254
+        },
+        {
+          "outer_fold": 2,
+          "selected_baseline": "extra_trees_depth_None_leaf_10",
+          "selected_inner_paper_macro_rmse": 0.5939210933661526,
+          "transfer_factor": 1.4511986329351856
+        },
+        {
+          "outer_fold": 3,
+          "selected_baseline": "random_forest_depth_None_leaf_10",
+          "selected_inner_paper_macro_rmse": 0.4529224670966643,
+          "transfer_factor": 1.4745094855263008
+        },
+        {
+          "outer_fold": 4,
+          "selected_baseline": "random_forest_depth_None_leaf_10",
+          "selected_inner_paper_macro_rmse": 0.5102991914227354,
+          "transfer_factor": 1.4717514124293785
+        },
+        {
+          "outer_fold": 5,
+          "selected_baseline": "affine",
+          "selected_inner_paper_macro_rmse": 0.585963307531021,
+          "transfer_factor": 1.4515776927255373
+        }
+      ]
+    },
+    "global_dcf_implied_q273_over_q298_at_1bar": 1.3258150647647684,
+    "matched_factor_is_independent_of_global_dcf_temperature_coefficient": true
+  },
+  "saturation_identifiability": {
+    "model": "langmuir_hill_sbet",
+    "rows": 906,
+    "papers": 68,
+    "curves_with_at_least_3_pressures": 12,
+    "papers_with_at_least_1_resolved_curve": 2,
+    "parameter_count": 5,
+    "jacobian_rank": 5,
+    "jacobian_condition_number": 389.7376899127876,
+    "corr_log_capacity_log_equilibrium_constant": -0.9999811511066733,
+    "bound_hits": "none",
+    "log_capacity_reference": 5.368340628406831,
+    "log_equilibrium_constant": -4.31930824079264,
+    "reference_saturation_fraction": 0.013134281743317329,
+    "weighted_log_residual_rmse": 0.48951395602923514
+  },
+  "loss_sensitivity": [
+    {
+      "loss": "linear",
+      "model": "condition_only",
+      "rmse": 2.4111200361803276,
+      "mae": 1.447924329967472,
+      "median_ae": 0.9733640663262106,
+      "r2": 0.7236294698195478,
+      "paper_macro_rmse": 1.6839459206406122,
+      "paper_macro_mae": 1.4317309905455888,
+      "paper_macro_median_ae": 1.303861113531423,
+      "log_q_ref": 1.0072004916957682,
+      "n_pressure": 0.5477093675902146,
+      "c_temperature": 1.1061519982822987,
+      "dcf_relative_paper_macro_improvement": 0.17801951134339433,
+      "alpha_sbet": NaN
+    },
+    {
+      "loss": "linear",
+      "model": "dcf_sbet",
+      "rmse": 1.884175426415366,
+      "mae": 1.1262354104922503,
+      "median_ae": 0.7041533948767665,
+      "r2": 0.8312294217355667,
+      "paper_macro_rmse": 1.3841706907194682,
+      "paper_macro_mae": 1.1659368889314887,
+      "paper_macro_median_ae": 1.0122498951108503,
+      "log_q_ref": 1.0345827967091594,
+      "n_pressure": 0.5098850666576487,
+      "c_temperature": 0.9127478021159656,
+      "dcf_relative_paper_macro_improvement": 0.17801951134339433,
+      "alpha_sbet": 0.24315115976471235
+    },
+    {
+      "loss": "soft_l1",
+      "model": "condition_only",
+      "rmse": 2.390099241126867,
+      "mae": 1.414925712664028,
+      "median_ae": 0.9359233601639141,
+      "r2": 0.7284274090921046,
+      "paper_macro_rmse": 1.6683582104980443,
+      "paper_macro_mae": 1.412106856597334,
+      "paper_macro_median_ae": 1.2654602004802245,
+      "log_q_ref": 1.0374490829408312,
+      "n_pressure": 0.543738829833611,
+      "c_temperature": 1.1809837986306155,
+      "dcf_relative_paper_macro_improvement": 0.17957599750360287,
+      "alpha_sbet": NaN
+    },
+    {
+      "loss": "soft_l1",
+      "model": "dcf_sbet",
+      "rmse": 1.8955930080931174,
+      "mae": 1.1052693501133446,
+      "median_ae": 0.6834072033906682,
+      "r2": 0.8291778184373186,
+      "paper_macro_rmse": 1.3687611206545323,
+      "paper_macro_mae": 1.1517846463840251,
+      "paper_macro_median_ae": 1.0010115712017325,
+      "log_q_ref": 1.0597688280323556,
+      "n_pressure": 0.5015916352918791,
+      "c_temperature": 1.0073394567569962,
+      "dcf_relative_paper_macro_improvement": 0.17957599750360287,
+      "alpha_sbet": 0.24378212405408287
+    }
+  ],
+  "gates": {
+    "minimum_50_papers": true,
+    "sbet_selected_in_at_least_80pct_outer_folds": true,
+    "sbet_selected_in_at_least_80pct_broad_folds": true,
+    "paper_macro_improvement_at_least_10pct": true,
+    "broad_sensitivity_improvement_at_least_10pct": true,
+    "paired_paper_bootstrap_ci_supports_improvement": true,
+    "broad_paired_bootstrap_ci_supports_improvement": true,
+    "alpha_sbet_cluster_bootstrap_ci_positive": true,
+    "broad_alpha_sbet_cluster_bootstrap_ci_positive": true,
+    "improves_in_at_least_90pct_repeated_holdouts": true,
+    "repeated_holdout_median_improvement_at_least_10pct": true,
+    "positive_improvement_in_all_temporal_tests": true,
+    "positive_improvement_in_at_least_75pct_families": true,
+    "dimensionless_unit_invariance_below_1e_10": true,
+    "descriptor_improves_under_linear_and_robust_loss": true
+  }
+}

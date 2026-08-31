@@ -1,0 +1,136 @@
+{
+  "architecture": "arm64",
+  "code_provenance": {
+    "note": "Frozen numerical outputs are unchanged. The release runner contains portable default paths and manifest serialization; the execution-time source hash is retained separately.",
+    "release_runner": "regression_fitting/paired_chemistry_comparison.py",
+    "release_runner_sha256": "5f406b0c7fd6a01333c9c39add1734e0870397cfaef924906ba8891ccf32b863",
+    "runner_sha256_at_execution": "2f2a6203c4c526e8467b3331609a6071d969644049bb97cefbf36ee89d51ea41"
+  },
+  "completed": true,
+  "configuration": {
+    "bootstrap_replicates": 2000,
+    "contrasts": [],
+    "fold_registry": "results/frozen_runs/black_box/folds/article_outer_folds.csv",
+    "inner_folds": 4,
+    "models": [
+      "RF",
+      "CatBoost",
+      "DT",
+      "ANN",
+      "XGB",
+      "SVM",
+      "ElasticNet",
+      "ExtraTrees",
+      "HistGradientBoosting"
+    ],
+    "optuna_jobs": 1,
+    "outer_folds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "output": "results/frozen_runs/black_box/complete8/lambda_0p07",
+    "overfit_penalty": {
+      "alpha": 0.07,
+      "definition": "validation_paper_macro_rmse * [1 + alpha * max(validation/training - 1, 0)]",
+      "training_error": "mean inner-fold training paper-macro RMSE",
+      "validation_error": "pooled inner-OOF paper-macro RMSE"
+    },
+    "preprocessing": {
+      "aggregate_duplicate_inputs": false,
+      "chemistry_imputer": "training-partition unique-material median",
+      "chemistry_indicators": "created from raw NaN before imputation",
+      "input_scaler": "training-partition StandardScaler",
+      "log_epsilon": 1e-08,
+      "log_features": [
+        "Vtotal (cm3g-1)",
+        "Vmicro (cm3g-1)",
+        "P (bar)"
+      ],
+      "target_transform": "log1p then training-partition StandardScaler"
+    },
+    "profiles": [
+      {
+        "cohort": "complete295",
+        "description": "295 chemistry-complete rows: eight inputs, no imputation",
+        "features": [
+          "Sbet (m2g-1)",
+          "Vtotal (cm3g-1)",
+          "Vmicro (cm3g-1)",
+          "P (bar)",
+          "T (K)",
+          "C (%)",
+          "O (%)",
+          "N (%)"
+        ],
+        "impute_chemistry": false,
+        "name": "complete8",
+        "scientific_predictor_count": 8,
+        "technical_indicator_count": 0
+      }
+    ],
+    "sample_weighting": "paper",
+    "seed": 20260711,
+    "source": "data/co2_adsorption.csv",
+    "threads": 4,
+    "tune_trials": 50,
+    "tuning": "nested"
+  },
+  "data_audit": {
+    "aggregate_duplicate_inputs": false,
+    "chemistry_missing_rows": {
+      "C (%)": 534,
+      "N (%)": 590,
+      "O (%)": 530
+    },
+    "chemistry_sum_above_100_01_rows": 4,
+    "chemistry_sum_max": 103.09,
+    "chemistry_values_outside_0_100": 0,
+    "complete_material_keys": 147,
+    "complete_papers": 34,
+    "complete_record_order_sha256": "5166e2c0326a93c5c22785807495625e14cc5f460f048710435eaa705be3da07",
+    "complete_rows": 295,
+    "core_material_keys": 421,
+    "core_papers": 68,
+    "core_record_order_sha256": "23fd9b707d1817c5de31e03df51732a9f567ef3b58ee614c7f1703b1ab877ac1",
+    "core_rows": 906,
+    "missing_patterns_C_O_N_1_is_missing": {
+      "000": 295,
+      "001": 61,
+      "010": 16,
+      "101": 20,
+      "110": 5,
+      "111": 509
+    },
+    "partial_chemistry_rows": 102,
+    "selection": "analysis_tier == 'homogeneous_core'",
+    "source_path": "data/co2_adsorption.csv",
+    "source_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070"
+  },
+  "derived_merge": {
+    "component_run_ids": [
+      "",
+      ""
+    ],
+    "reason": "Recovered completed model families from an interrupted all-nine run without repeating Optuna studies."
+  },
+  "executable": "python",
+  "finished_at": "2026-08-04T17:18:11.107250+09:00",
+  "fold_registry_sha256": "a2513fc04e4c91f145d0f3493276c8eb9985809a238db905ef604bab75e76a41",
+  "package_versions": {
+    "catboost": "1.2.10",
+    "numpy": "2.4.6",
+    "optuna": "4.9.0",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.0",
+    "torch": "2.13.0",
+    "xgboost": "3.2.0"
+  },
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "python": "3.11.15 (main, Jun 23 2026, 15:46:51) [Clang 22.1.3 ]",
+  "release_metadata_note": "Workstation paths were rewritten after the run; prediction and metric files were not modified.",
+  "source_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070",
+  "started_at": "2026-08-04T15:50:24.712417+09:00"
+}

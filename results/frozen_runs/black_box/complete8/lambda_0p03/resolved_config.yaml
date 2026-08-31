@@ -1,0 +1,61 @@
+source: data/co2_adsorption.csv
+fold_registry: results/frozen_runs/black_box/folds/article_outer_folds.csv
+output: results/frozen_runs/black_box/complete8/lambda_0p03
+models:
+- RF
+- CatBoost
+- DT
+- ANN
+- XGB
+- SVM
+- ElasticNet
+- ExtraTrees
+- HistGradientBoosting
+profiles:
+- name: complete8
+  cohort: complete295
+  features:
+  - Sbet (m2g-1)
+  - Vtotal (cm3g-1)
+  - Vmicro (cm3g-1)
+  - P (bar)
+  - T (K)
+  - C (%)
+  - O (%)
+  - N (%)
+  scientific_predictor_count: 8
+  technical_indicator_count: 0
+  impute_chemistry: false
+  description: '295 chemistry-complete rows: eight inputs, no imputation'
+contrasts: []
+tuning: nested
+tune_trials: 50
+inner_folds: 4
+outer_folds:
+- 1
+- 2
+- 3
+- 4
+- 5
+bootstrap_replicates: 2000
+seed: 20260711
+sample_weighting: paper
+threads: 4
+optuna_jobs: 1
+overfit_penalty:
+  alpha: 0.03
+  definition: validation_paper_macro_rmse * [1 + alpha * max(validation/training -
+    1, 0)]
+  training_error: mean inner-fold training paper-macro RMSE
+  validation_error: pooled inner-OOF paper-macro RMSE
+preprocessing:
+  chemistry_indicators: created from raw NaN before imputation
+  chemistry_imputer: training-partition unique-material median
+  log_features:
+  - Vtotal (cm3g-1)
+  - Vmicro (cm3g-1)
+  - P (bar)
+  log_epsilon: 1.0e-08
+  input_scaler: training-partition StandardScaler
+  target_transform: log1p then training-partition StandardScaler
+  aggregate_duplicate_inputs: false

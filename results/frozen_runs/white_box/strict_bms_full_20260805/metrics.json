@@ -1,0 +1,97 @@
+{
+  "primary_estimand": "concatenated outer-OOF article-macro RMSE in mmol g^-1",
+  "metrics": [
+    {
+      "model": "bms_extended",
+      "records": 906,
+      "articles": 68,
+      "rmse": 2.175328734143433,
+      "mae": 1.2594280610365631,
+      "median_ae": 0.7921372023107591,
+      "r2": 0.7750407472663992,
+      "paper_macro_rmse": 1.5136722129574613,
+      "paper_macro_mae": 1.283077409807024,
+      "paper_macro_median_ae": 1.1238193787955064
+    },
+    {
+      "model": "bms_strict",
+      "records": 906,
+      "articles": 68,
+      "rmse": 1.8841754257604733,
+      "mae": 1.126235411610283,
+      "median_ae": 0.704153403533299,
+      "r2": 0.8312294218528877,
+      "paper_macro_rmse": 1.3841706913683496,
+      "paper_macro_mae": 1.1659368896766695,
+      "paper_macro_median_ae": 1.0122498955165689
+    },
+    {
+      "model": "condition_only_anchor",
+      "records": 906,
+      "articles": 68,
+      "rmse": 2.4111200354155367,
+      "mae": 1.4479243289676318,
+      "median_ae": 0.9733640754024779,
+      "r2": 0.7236294699948735,
+      "paper_macro_rmse": 1.683945920413495,
+      "paper_macro_mae": 1.4317309906665492,
+      "paper_macro_median_ae": 1.3038611137738325
+    },
+    {
+      "model": "dcf_anchor",
+      "records": 906,
+      "articles": 68,
+      "rmse": 1.8841754257604733,
+      "mae": 1.126235411610283,
+      "median_ae": 0.704153403533299,
+      "r2": 0.8312294218528877,
+      "paper_macro_rmse": 1.3841706913683496,
+      "paper_macro_mae": 1.1659368896766695,
+      "paper_macro_median_ae": 1.0122498955165689
+    }
+  ],
+  "paired_article_bootstrap_comparisons": [
+    {
+      "comparison": "bms_extended_minus_condition_only_anchor",
+      "candidate": "bms_extended",
+      "comparator": "condition_only_anchor",
+      "article_macro_rmse_delta_mmol_g": -0.17027370745603357,
+      "article_cluster_95ci_low_mmol_g": -0.2961665160591756,
+      "article_cluster_95ci_high_mmol_g": -0.05950286861643447
+    },
+    {
+      "comparison": "bms_extended_minus_dcf_anchor",
+      "candidate": "bms_extended",
+      "comparator": "dcf_anchor",
+      "article_macro_rmse_delta_mmol_g": 0.12950152158911185,
+      "article_cluster_95ci_low_mmol_g": 0.03982960483725633,
+      "article_cluster_95ci_high_mmol_g": 0.2466360731212467
+    },
+    {
+      "comparison": "bms_strict_minus_condition_only_anchor",
+      "candidate": "bms_strict",
+      "comparator": "condition_only_anchor",
+      "article_macro_rmse_delta_mmol_g": -0.2997752290451454,
+      "article_cluster_95ci_low_mmol_g": -0.46286226472713254,
+      "article_cluster_95ci_high_mmol_g": -0.1578611688566316
+    },
+    {
+      "comparison": "bms_strict_minus_dcf_anchor",
+      "candidate": "bms_strict",
+      "comparator": "dcf_anchor",
+      "article_macro_rmse_delta_mmol_g": 0.0,
+      "article_cluster_95ci_low_mmol_g": 0.0,
+      "article_cluster_95ci_high_mmol_g": 0.0
+    },
+    {
+      "comparison": "bms_extended_minus_bms_strict",
+      "candidate": "bms_extended",
+      "comparator": "bms_strict",
+      "article_macro_rmse_delta_mmol_g": 0.12950152158911185,
+      "article_cluster_95ci_low_mmol_g": 0.043743313383718264,
+      "article_cluster_95ci_high_mmol_g": 0.25044181596359594
+    }
+  ],
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20260711
+}

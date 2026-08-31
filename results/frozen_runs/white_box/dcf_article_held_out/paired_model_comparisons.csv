@@ -1,0 +1,16 @@
+analysis_tier,comparison,paper_macro_rmse_delta,ci_low,ci_high,model_a_improves_if_negative
+homogeneous_core,dcf_sbet_minus_condition_only,-0.299775229921144,-0.46286226789288965,-0.15786117203861788,True
+homogeneous_core,dcf_sbet_minus_dcf_vmicro,-0.07690246661601732,-0.19570125480284786,0.010732077743847235,False
+homogeneous_core,dcf_sbet_minus_dcf_vtotal,-0.07690945590204924,-0.12558669735707498,-0.022899023736787556,True
+homogeneous_core,dcf_sbet_minus_dcf_joint,-0.01400112049772831,-0.03890863946339097,0.000804742667314523,False
+homogeneous_core,dcf_pressure_adaptive_minus_dcf_sbet,-0.029455993910350593,-0.12400593775569509,0.03261117710892546,False
+homogeneous_core,dcf_sbet_minus_langmuir_sbet,-0.2298766223891462,-0.538835896139197,-0.0019763977034398003,True
+homogeneous_core,dcf_sbet_minus_langmuir_hill_sbet,-0.0031766162579408936,-0.012332216682863129,0.0021723627677833948,False
+homogeneous_core,dcf_sbet_minus_nested_ml_baseline,-0.12945865464162726,-0.35186691871310516,0.06250617844119769,False
+broad_sensitivity,dcf_sbet_minus_condition_only,-0.3763645038192589,-0.5743980282888819,-0.2109118466632699,True
+broad_sensitivity,dcf_sbet_minus_dcf_vmicro,-0.12895720208487113,-0.2383369978844837,-0.034033159475708924,True
+broad_sensitivity,dcf_sbet_minus_dcf_vtotal,-0.12385694112364894,-0.18118910353091483,-0.06951111076436367,True
+broad_sensitivity,dcf_sbet_minus_dcf_joint,-0.003196123123662723,-0.012121858249915901,0.003702328381307435,False
+broad_sensitivity,dcf_pressure_adaptive_minus_dcf_sbet,0.0004886326625504043,-0.14304323186756956,0.12003727833738739,False
+broad_sensitivity,dcf_sbet_minus_langmuir_sbet,-0.13110225350641153,-0.3681527820752375,0.024909605795831718,False
+broad_sensitivity,dcf_sbet_minus_langmuir_hill_sbet,0.005603120682615427,-0.019450925805093958,0.03124284787009117,False

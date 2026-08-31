@@ -1,0 +1,6 @@
+comparison,candidate,comparator,article_macro_rmse_delta_mmol_g,article_cluster_95ci_low_mmol_g,article_cluster_95ci_high_mmol_g
+bms_extended_minus_condition_only_anchor,bms_extended,condition_only_anchor,-0.17027370745603357,-0.2961665160591756,-0.05950286861643447
+bms_extended_minus_dcf_anchor,bms_extended,dcf_anchor,0.12950152158911185,0.03982960483725633,0.2466360731212467
+bms_strict_minus_condition_only_anchor,bms_strict,condition_only_anchor,-0.2997752290451454,-0.46286226472713254,-0.1578611688566316
+bms_strict_minus_dcf_anchor,bms_strict,dcf_anchor,0.0,0.0,0.0
+bms_extended_minus_bms_strict,bms_extended,bms_strict,0.12950152158911185,0.043743313383718264,0.25044181596359594

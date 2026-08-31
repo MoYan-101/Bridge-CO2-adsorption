@@ -1,0 +1,4 @@
+descriptor_a,descriptor_b,unique_article_material_keys,raw_spearman,log_log_pearson
+reported_sbet,reported_vmicro,421,0.89079306905586741,0.90388031462736307
+reported_sbet,reported_vtotal,421,0.85832179615026061,0.90826632902515891
+reported_vmicro,reported_vtotal,421,0.74236089396755545,0.78137584493067147

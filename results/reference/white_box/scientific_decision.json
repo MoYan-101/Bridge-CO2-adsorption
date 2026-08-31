@@ -1,0 +1,13 @@
+{
+  "independent_papers": 68,
+  "kish_effective_papers": 20.85033529770372,
+  "max_paper_row_share": 0.17218543046357615,
+  "curves_with_at_least_3_pressures": 12,
+  "temperature_pairs": 278,
+  "papers_with_temperature_pairs": 29,
+  "global_isotherm_law_identifiable": false,
+  "paired_temperature_analysis_supported": true,
+  "full_profile_bms_allowed": false,
+  "recommended_primary_claim": "identifiability_and_transferability_boundary",
+  "bms_stop_reason": "NO_IDENTIFIABLE_GLOBAL_ISOTHERM_LAW; run deterministic physics screening only"
+}

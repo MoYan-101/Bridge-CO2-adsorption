@@ -1,0 +1,16 @@
+# Direct dependencies used by the frozen Python 3.11 workflow.
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.16.3
+scikit-learn==1.9.0
+PyYAML==6.0.3
+optuna==4.9.0
+torch==2.13.0
+xgboost==3.2.0
+catboost==1.2.10
+shap==0.49.1
+sympy==1.14.0
+
+# No figure-generation scripts are distributed. Matplotlib remains because
+# the pinned third-party machine-scientist backend imports it at module load.
+matplotlib==3.11.1

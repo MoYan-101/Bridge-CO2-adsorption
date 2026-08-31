@@ -1,0 +1,4 @@
+analysis_scope,lambda_OF_settings,contrast,total_intervals,improve,crosses_zero,worsen
+chemistry controls; three lambda_OF settings only,0; 0.005; 0.01,A_total_chemistry_and_missingness,27,0,13,14
+chemistry controls; three lambda_OF settings only,0; 0.005; 0.01,C_chemistry_beyond_missingness,27,1,17,9
+chemistry controls; three lambda_OF settings only,0; 0.005; 0.01,D_measured_complete_case_chemistry,27,1,25,1

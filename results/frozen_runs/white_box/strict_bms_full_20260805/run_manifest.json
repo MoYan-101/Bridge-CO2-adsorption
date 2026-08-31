@@ -1,0 +1,258 @@
+{
+  "claim_boundaries": {
+    "global_saturation_law_not_tested": true,
+    "guided_not_de_novo": true,
+    "primary_complete8_ann_rmse_direct_comparison_allowed": false,
+    "qmax_or_K_interpretation_allowed": false
+  },
+  "code_provenance": {
+    "execution_time_sha256": {
+      "symbolic_bms_search/bms_adapter.py": "0f0708e6cce02b01fb426dfcc830acb35aa5f57341bf5eb369c251a54e9d8b26",
+      "symbolic_bms_search/evaluation_protocol.py": "d87a67df045b75a16b3b7c0107a267e438902928ac9cba75ae72766bb6f3c71b",
+      "symbolic_bms_search/run_dcf_like_bms.py": "b819d71420ccf934c8f5fe4be5e846e6b055d6681a676c306b042988bf367ce8"
+    },
+    "note": "Execution-time hashes are preserved. Release files add portable paths and an explicit --bms-source option; frozen numerical outputs are unchanged.",
+    "release_code_sha256": {
+      "symbolic_bms_search/bms_adapter.py": "0f0708e6cce02b01fb426dfcc830acb35aa5f57341bf5eb369c251a54e9d8b26",
+      "symbolic_bms_search/evaluation_protocol.py": "d87a67df045b75a16b3b7c0107a267e438902928ac9cba75ae72766bb6f3c71b",
+      "symbolic_bms_search/run_dcf_like_bms.py": "ecd6ef688ba2f4aaa7798a755e69407713e0ee18820cfa777e769fda3855bb9d"
+    }
+  },
+  "completed_at_utc": "2026-08-05T21:06:51.181729+00:00",
+  "dimensionless_coordinates": {
+    "target": "ln(q / [1 mmol g^-1])",
+    "x_P": "ln(P / [1 bar])",
+    "x_S": "ln(S_BET / [1000 m^2 g^-1])",
+    "x_T": "1000 K * (1/T - 1/[298.15 K])"
+  },
+  "gate_audit": {
+    "decision_file": "results/reference/white_box/scientific_decision.json",
+    "decision_file_sha256": "a25bdf0e72101001f2e3eecc7eb83df6044f3e02098ec267a81dbe95d02f6c9a",
+    "global_saturation_identifiability_gate_required": false,
+    "legacy_bms_stop_reason": "NO_IDENTIFIABLE_GLOBAL_ISOTHERM_LAW; run deterministic physics screening only",
+    "legacy_full_profile_bms_allowed": false,
+    "override_used": false,
+    "reason": "scope_does_not_claim_global_saturation_law",
+    "runtime_profile": "full",
+    "saturation_mechanism_claim_allowed": false,
+    "scientific_scope": "dcf_like_empirical_scaling_audit"
+  },
+  "input": {
+    "aggregate_duplicate_inputs": false,
+    "analysis_tier": "homogeneous_core",
+    "articles": 68,
+    "chemistry_missing_rows": {
+      "C (%)": 534,
+      "N (%)": 590,
+      "O (%)": 530
+    },
+    "chemistry_sum_above_100_01_rows": 4,
+    "chemistry_sum_max": 103.09,
+    "chemistry_values_outside_0_100": 0,
+    "complete_material_keys": 147,
+    "complete_papers": 34,
+    "complete_record_order_sha256": "5166e2c0326a93c5c22785807495625e14cc5f460f048710435eaa705be3da07",
+    "complete_rows": 295,
+    "core_material_keys": 421,
+    "core_papers": 68,
+    "core_record_order_sha256": "23fd9b707d1817c5de31e03df51732a9f567ef3b58ee614c7f1703b1ab877ac1",
+    "core_rows": 906,
+    "fold_registry_path": "results/frozen_runs/black_box/folds/article_outer_folds.csv",
+    "fold_registry_sha256": "a2513fc04e4c91f145d0f3493276c8eb9985809a238db905ef604bab75e76a41",
+    "missing_patterns_C_O_N_1_is_missing": {
+      "000": 295,
+      "001": 61,
+      "010": 16,
+      "101": 20,
+      "110": 5,
+      "111": 509
+    },
+    "partial_chemistry_rows": 102,
+    "records": 906,
+    "records_path": "data/co2_adsorption.csv",
+    "records_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070",
+    "selection": "analysis_tier == 'homogeneous_core'",
+    "source_path": "data/co2_adsorption.csv",
+    "source_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070"
+  },
+  "outputs": {
+    "bms_gate_audit.json": {
+      "bytes": 603,
+      "sha256": "f6315d2b6c305eb6a73531162e3c48d4968bb3fc6318342adf27dc1eed454081"
+    },
+    "candidate_catalog.csv": {
+      "bytes": 1048033,
+      "sha256": "c9bee9bae24e5523e3cd0fdd3e250957013e29bded2bad4981d717657c2fcc4a"
+    },
+    "discovery_decision.json": {
+      "bytes": 1487,
+      "sha256": "0f5cb1d7fa8bc2f8ad28553ce8d68ccac28b07fdade7d01de8c793749f31a48f"
+    },
+    "formula_recurrence.csv": {
+      "bytes": 634,
+      "sha256": "43c7698a0437b25066a91d9713749ae51e59408c9a3341214e6f7c360e737df2"
+    },
+    "inner_family_scores.csv": {
+      "bytes": 28302,
+      "sha256": "d52fbf72f37efa3878fce0b494b8bc879572671fe1f2080b37be98340424c2b2"
+    },
+    "inner_fold_registry.csv": {
+      "bytes": 7924,
+      "sha256": "02d27a90c73453f43ecca32f7def6ffce421b3bab18b18a354eab5a6c484b099"
+    },
+    "inner_local_winners.csv": {
+      "bytes": 5996,
+      "sha256": "26b077d3a3bcff2879f312d7a7684d5bbb5e1788f0fe57d62d76019baeb8fc39"
+    },
+    "metrics.csv": {
+      "bytes": 710,
+      "sha256": "7fd6f350200f92d42cb508d84c345397320195a4d151d10790dff664fa4499f2"
+    },
+    "metrics.json": {
+      "bytes": 3274,
+      "sha256": "12fa1821e74d31c312ab85fa9ebd6c16eb4081a314e4d5567a68d7d6fe937780"
+    },
+    "oof_predictions.csv": {
+      "bytes": 327737,
+      "sha256": "f01e2faf9a382f09ac806bd488e1a3c4cf5bcd66619dc6a98c11df83c0723719"
+    },
+    "outer_fold_equations.csv": {
+      "bytes": 8462,
+      "sha256": "445db760cd4aeff3ad365023141cbcf58b74ff5a9a175c4c059698c2877d557f"
+    },
+    "outer_fold_registry.csv": {
+      "bytes": 2487,
+      "sha256": "9530e394a658ff3a4813b6e9264d994df440c9d52b0ce01d7b14e79054b76c4c"
+    },
+    "paired_comparisons.csv": {
+      "bytes": 690,
+      "sha256": "54bc4f1d2477776c36ca6f3a7e9aaf359d4416c96ccf450ba6f05305724efd2e"
+    },
+    "pooled_descriptive_equations.csv": {
+      "bytes": 1896,
+      "sha256": "82f0b2b3669a152520b1e15f73150f35b9122f81867d8c8515ea38c3de03fe12"
+    },
+    "summary.md": {
+      "bytes": 2850,
+      "sha256": "caafda44c28564ab1eb3ba23dca90838f6fbffca6a286535525421f4c6e961a1"
+    }
+  },
+  "protocol": {
+    "analyzed_inner_folds": 4,
+    "analyzed_outer_folds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "article_balanced_bounded_outer_refit": true,
+    "article_balanced_search_resampling": true,
+    "bms_seeds": [
+      7,
+      42,
+      2026
+    ],
+    "bms_source": "external/machine-scientist",
+    "claim_eligible_run": true,
+    "configured_inner_folds": 4,
+    "outer_metric": "concatenated article-held-out article-macro RMSE",
+    "outer_test_used_for_selection": false,
+    "priors": {
+      "extended": {
+        "path": "external/machine-scientist/Prior/final_prior_param_sq.named_equations.nv6.np6.2016-07-11 17:20:53.095614.dat",
+        "sha256": "5415ee9f7b4addf8297e646ac330da6bf03f784c44fe5966958ed2afeeb2574a"
+      },
+      "strict": {
+        "path": "external/machine-scientist/Prior/final_prior_param_sq.named_equations.nv3.np3.2017-06-13 08:55:24.082204.dat",
+        "sha256": "d4aa2d74c72b37c0840c6fb55d349728d9a86b4b6bde41442d96136bd41e2778"
+      }
+    },
+    "requested_search_spaces": [
+      "strict",
+      "extended"
+    ],
+    "runtime_profile": {
+      "bms_seeds": [
+        7,
+        42,
+        2026
+      ],
+      "bootstrap_replicates": 2000,
+      "burnin": 250,
+      "claim_eligible": true,
+      "inner_folds": null,
+      "max_candidates": 50,
+      "name": "full",
+      "outer_folds": null,
+      "progress_every": 50,
+      "samples": 250,
+      "temperatures": [
+        1.0,
+        1.04,
+        1.0816000000000001,
+        1.124864,
+        1.1698585600000002,
+        1.2166529024000001,
+        1.2653190184960004,
+        1.3159317792358403,
+        1.3685690504052739,
+        1.423311812421485,
+        1.4802442849183444,
+        1.5394540563150783
+      ],
+      "thin": 10
+    },
+    "search_spaces": {
+      "extended": {
+        "basis": [
+          "x_S",
+          "x_P",
+          "x_T",
+          "x_SxP",
+          "x_P2",
+          "x_S2"
+        ],
+        "max_tree_size": 17,
+        "name": "extended",
+        "num_parameters": 6,
+        "operators": {
+          "*": 2,
+          "+": 2,
+          "-": 1
+        }
+      },
+      "strict": {
+        "basis": [
+          "x_S",
+          "x_P",
+          "x_T"
+        ],
+        "max_tree_size": 13,
+        "name": "strict",
+        "num_parameters": 3,
+        "operators": {
+          "*": 2,
+          "+": 2,
+          "-": 1
+        }
+      }
+    },
+    "seed": 20260711,
+    "selection_metric": "inner article-macro RMSE in raw uptake units",
+    "selection_tolerance_ratio": 0.02
+  },
+  "python": {
+    "executable": "python",
+    "version": "3.11.15"
+  },
+  "run_kind": "guided_dcf_like_bms",
+  "scientific_scope": "empirical_scaling_not_saturation_discovery",
+  "status": "complete",
+  "third_party_backend": {
+    "commit": "c790f7cf35b5327deaf6e1a7fc9d4f02f6fb7fd9",
+    "license_status": "no license file identified; obtain and review separately",
+    "repository": "https://bitbucket.org/rguimera/machine-scientist.git",
+    "vendored": false
+  }
+}

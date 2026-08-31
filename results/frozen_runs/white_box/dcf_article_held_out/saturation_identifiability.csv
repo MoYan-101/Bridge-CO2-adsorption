@@ -1,0 +1,3 @@
+model,rows,papers,curves_with_at_least_3_pressures,papers_with_at_least_1_resolved_curve,parameter_count,jacobian_rank,jacobian_condition_number,corr_log_capacity_log_equilibrium_constant,bound_hits,log_capacity_reference,log_equilibrium_constant,reference_saturation_fraction,weighted_log_residual_rmse
+langmuir_sbet,906,68,12,2,4,4,11.773773796118139,-0.9776864026272151,none,2.596201762502009,-1.2717102195429761,0.2189646312723608,0.51391153577498
+langmuir_hill_sbet,906,68,12,2,5,5,389.7376899127876,-0.9999811511066733,none,5.368340628406831,-4.31930824079264,0.013134281743317329,0.48951395602923514

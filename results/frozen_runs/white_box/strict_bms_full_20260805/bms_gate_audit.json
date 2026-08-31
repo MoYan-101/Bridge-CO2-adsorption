@@ -1,0 +1,12 @@
+{
+  "decision_file": "results/reference/white_box/scientific_decision.json",
+  "decision_file_sha256": "a25bdf0e72101001f2e3eecc7eb83df6044f3e02098ec267a81dbe95d02f6c9a",
+  "global_saturation_identifiability_gate_required": false,
+  "legacy_bms_stop_reason": "NO_IDENTIFIABLE_GLOBAL_ISOTHERM_LAW; run deterministic physics screening only",
+  "legacy_full_profile_bms_allowed": false,
+  "override_used": false,
+  "reason": "scope_does_not_claim_global_saturation_law",
+  "runtime_profile": "full",
+  "saturation_mechanism_claim_allowed": false,
+  "scientific_scope": "dcf_like_empirical_scaling_audit"
+}

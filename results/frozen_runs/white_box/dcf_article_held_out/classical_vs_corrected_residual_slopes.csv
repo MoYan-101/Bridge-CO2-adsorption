@@ -1,0 +1,3 @@
+series,paper_balanced_intercept,paper_balanced_slope,paper_bootstrap_ci_low,paper_bootstrap_ci_high,bootstrap_replicates
+Classical residual,-0.0018079878959683237,0.24903171576108726,0.1874004768502203,0.32740534380682346,2000
+Corrected residual,-0.004968888691068517,0.009415569920789428,-0.05109582515558037,0.09199113252580965,2000

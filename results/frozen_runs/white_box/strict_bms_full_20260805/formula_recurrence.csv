@@ -1,0 +1,17 @@
+model,row_type,key,count,denominator,fraction
+bms_extended,family,x_S+x_P+x_T,3,5,0.6
+bms_extended,family,x_S+x_P+x_T+x_SxP,1,5,0.2
+bms_extended,family,x_P+x_T,1,5,0.2
+bms_extended,coordinate,x_S,4,5,0.8
+bms_extended,coordinate,x_P,5,5,1.0
+bms_extended,coordinate,x_T,5,5,1.0
+bms_extended,coordinate,x_SxP,1,5,0.2
+bms_extended,coordinate,x_P2,0,5,0.0
+bms_extended,coordinate,x_S2,0,5,0.0
+bms_strict,family,x_S+x_P+x_T,5,5,1.0
+bms_strict,coordinate,x_S,5,5,1.0
+bms_strict,coordinate,x_P,5,5,1.0
+bms_strict,coordinate,x_T,5,5,1.0
+bms_strict,coordinate,x_SxP,0,5,0.0
+bms_strict,coordinate,x_P2,0,5,0.0
+bms_strict,coordinate,x_S2,0,5,0.0

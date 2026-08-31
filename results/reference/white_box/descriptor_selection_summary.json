@@ -1,0 +1,176 @@
+{
+  "correlations": {
+    "log_metric": "Pearson correlation after base-10 log transform of both descriptors",
+    "pairs": [
+      {
+        "descriptor_a": "reported_sbet",
+        "descriptor_b": "reported_vmicro",
+        "log_log_pearson": 0.9038803146273631,
+        "raw_spearman": 0.8907930690558674,
+        "unique_article_material_keys": 421
+      },
+      {
+        "descriptor_a": "reported_sbet",
+        "descriptor_b": "reported_vtotal",
+        "log_log_pearson": 0.9082663290251589,
+        "raw_spearman": 0.8583217961502606,
+        "unique_article_material_keys": 421
+      },
+      {
+        "descriptor_a": "reported_vmicro",
+        "descriptor_b": "reported_vtotal",
+        "log_log_pearson": 0.7813758449306715,
+        "raw_spearman": 0.7423608939675554,
+        "unique_article_material_keys": 421
+      }
+    ],
+    "raw_metric": "Spearman correlation on reported values"
+  },
+  "evidence_boundary": "Reported S_BET is the most stable operational descriptor in this nested single-descriptor contest. The homogeneous-core paired interval supports it over reported V_total, whereas strict superiority over reported V_micro is unresolved; the strong descriptor correlations preclude a unique mechanistic interpretation.",
+  "generated_by": "historical build_descriptor_selection_audit.py (not distributed)",
+  "inputs": {
+    "dataset": {
+      "bytes": 518299,
+      "path": "data/co2_adsorption.csv",
+      "selection": "complete physical fields; analysis_tier selects homogeneous_core",
+      "sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070"
+    },
+    "model_metrics": {
+      "bytes": 3338,
+      "path": "results/frozen_runs/white_box/dcf_article_held_out/model_metrics.csv",
+      "sha256": "a39b80681956ca1aade7ba4f6c100708b2643b2e8b95e3a57c6741c8f76e7f83"
+    },
+    "nested_descriptor_selection": {
+      "bytes": 2286,
+      "path": "results/frozen_runs/white_box/dcf_article_held_out/nested_descriptor_selection.csv",
+      "sha256": "f8ec540963876c71143cdc359ecf6c24e35bb6b2309f650495d93d9c1070b263"
+    },
+    "oof_predictions": {
+      "bytes": 1375647,
+      "path": "results/frozen_runs/white_box/dcf_article_held_out/paper_grouped_oof_predictions.csv",
+      "sha256": "2dac721850c47387092f5f6d12200f53630fef0e39a297833e5636c03df9587b"
+    },
+    "paired_model_comparisons": {
+      "bytes": 1830,
+      "path": "results/frozen_runs/white_box/dcf_article_held_out/paired_model_comparisons.csv",
+      "sha256": "45528338e6c61a997c772177f8e1c48c5e0f873638c18f3e110218d51650c342"
+    }
+  },
+  "nested_single_descriptor_selection": {
+    "broad_sensitivity": {
+      "outer_folds": 5,
+      "selected_candidate": "dcf_sbet",
+      "selected_in_all_outer_folds": true,
+      "selected_outer_folds": 5
+    },
+    "homogeneous_core": {
+      "outer_folds": 5,
+      "selected_candidate": "dcf_sbet",
+      "selected_in_all_outer_folds": true,
+      "selected_outer_folds": 5
+    }
+  },
+  "outer_article_grouped_evaluation": {
+    "analysis_tier": "homogeneous_core",
+    "metric": "mean of held-out article-level RMSE values",
+    "models": {
+      "dcf_sbet": {
+        "aggregate_article_macro_rmse_mmol_g": 1.3841706907194682,
+        "descriptor": "reported_sbet",
+        "outer_fold_article_macro_rmse_mmol_g": {
+          "1": 0.8018509949131485,
+          "2": 1.3919368385138051,
+          "3": 1.2488911148000068,
+          "4": 1.9005732674237354,
+          "5": 1.6322037859413716
+        }
+      },
+      "dcf_vmicro": {
+        "aggregate_article_macro_rmse_mmol_g": 1.4610731573354858,
+        "descriptor": "reported_vmicro",
+        "outer_fold_article_macro_rmse_mmol_g": {
+          "1": 0.8785047416994084,
+          "2": 1.3355402299547383,
+          "3": 1.2590225839842588,
+          "4": 1.8989896400259065,
+          "5": 2.0033202768875813
+        }
+      },
+      "dcf_vtotal": {
+        "aggregate_article_macro_rmse_mmol_g": 1.4610801466215175,
+        "descriptor": "reported_vtotal",
+        "outer_fold_article_macro_rmse_mmol_g": {
+          "1": 0.9469864042194572,
+          "2": 1.4766145192639186,
+          "3": 1.29168548706873,
+          "4": 1.9813526614848693,
+          "5": 1.6601427402484927
+        }
+      }
+    },
+    "outer_folds": 5
+  },
+  "outputs": {
+    "correlations_csv": "results/reference/white_box/descriptor_correlations.csv",
+    "foldwise_errors_csv": "results/reference/white_box/descriptor_foldwise_errors.csv",
+    "paired_intervals_csv": "results/reference/white_box/descriptor_paired_intervals.csv"
+  },
+  "paired_article_bootstrap": {
+    "comparisons": [
+      {
+        "analysis_tier": "homogeneous_core",
+        "article_cluster_95ci_high_mmol_g": 0.010732077743847235,
+        "article_cluster_95ci_low_mmol_g": -0.19570125480284786,
+        "article_macro_rmse_delta_mmol_g": -0.07690246661601732,
+        "comparison": "dcf_sbet_minus_dcf_vmicro",
+        "descriptor_a": "reported_sbet",
+        "descriptor_b": "reported_vmicro",
+        "negative_favors_reported_sbet": true,
+        "strict_advantage_supported": false
+      },
+      {
+        "analysis_tier": "homogeneous_core",
+        "article_cluster_95ci_high_mmol_g": -0.022899023736787556,
+        "article_cluster_95ci_low_mmol_g": -0.12558669735707498,
+        "article_macro_rmse_delta_mmol_g": -0.07690945590204924,
+        "comparison": "dcf_sbet_minus_dcf_vtotal",
+        "descriptor_a": "reported_sbet",
+        "descriptor_b": "reported_vtotal",
+        "negative_favors_reported_sbet": true,
+        "strict_advantage_supported": true
+      },
+      {
+        "analysis_tier": "broad_sensitivity",
+        "article_cluster_95ci_high_mmol_g": -0.034033159475708924,
+        "article_cluster_95ci_low_mmol_g": -0.2383369978844837,
+        "article_macro_rmse_delta_mmol_g": -0.12895720208487113,
+        "comparison": "dcf_sbet_minus_dcf_vmicro",
+        "descriptor_a": "reported_sbet",
+        "descriptor_b": "reported_vmicro",
+        "negative_favors_reported_sbet": true,
+        "strict_advantage_supported": true
+      },
+      {
+        "analysis_tier": "broad_sensitivity",
+        "article_cluster_95ci_high_mmol_g": -0.06951111076436367,
+        "article_cluster_95ci_low_mmol_g": -0.18118910353091483,
+        "article_macro_rmse_delta_mmol_g": -0.12385694112364894,
+        "comparison": "dcf_sbet_minus_dcf_vtotal",
+        "descriptor_a": "reported_sbet",
+        "descriptor_b": "reported_vtotal",
+        "negative_favors_reported_sbet": true,
+        "strict_advantage_supported": true
+      }
+    ],
+    "interval_level": 0.95,
+    "metric": "article-averaged RMSE(descriptor A) minus article-averaged RMSE(descriptor B)",
+    "negative_favors": "reported_sbet"
+  },
+  "run_id": "descriptor_selection_audit_20260805",
+  "schema_version": 1,
+  "scope": {
+    "evidence_type": "derived audit of frozen publication-analysis outputs",
+    "new_model_fitting_performed": false
+  },
+  "unique_article_material_keys": 421
+}

@@ -1,0 +1,4 @@
+model,records,articles,selected_exact_dcf_outer_folds,article_macro_rmse_mmol_g,row_rmse_mmol_g,max_abs_difference_vs_dcf_mmol_g
+bms_strict,906,68,5,1.3841706913683496,1.8841754257604733,0.0
+dcf_anchor,906,68,5,1.3841706913683496,1.8841754257604733,0.0
+bms_extended,906,68,3,1.5136722129574611,2.175328734143433,7.67998922536209

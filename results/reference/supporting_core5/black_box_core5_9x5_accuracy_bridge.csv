@@ -1,0 +1,9 @@
+display_label,model_family,profile,overfit_penalty_lambda,paper_macro_rmse,rows,papers,validation_scope,selection_note,article_averaged_rmse
+Same form refitted without S_BET,condition_only,"P,T",,1.6839459206406122,906,68,5-fold article-grouped outer OOF,white-box comparator,1.6839459206406122
+Descriptor-corrected Freundlich equation,dcf_sbet,"P,T,SBET",,1.3841706907194682,906,68,5-fold article-grouped outer OOF,equation selected by DCF and strict BMS,1.3841706907194682
+"SVM core5, lambda=0",SVM,core5,0.0,1.383050973827702,906,68,5-fold article-grouped outer OOF,lambda sensitivity; not selected by outer error,1.383050973827702
+"ANN core5, lambda=0",ANN,core5,0.0,1.443644197630823,906,68,5-fold article-grouped outer OOF,lambda sensitivity; not selected by outer error,1.443644197630823
+"ANN core5, lambda=0.005",ANN,core5,0.005,1.3058155024359377,906,68,5-fold article-grouped outer OOF,lambda sensitivity; not selected by outer error,1.3058155024359377
+"ANN core5, lambda=0.01",ANN,core5,0.01,1.290297298589003,906,68,5-fold article-grouped outer OOF,lambda sensitivity; not selected by outer error,1.290297298589003
+"ANN core5, lambda=0.03",ANN,core5,0.03,1.549722531752343,906,68,5-fold article-grouped outer OOF,lambda sensitivity; not selected by outer error,1.549722531752343
+"ANN core5, lambda=0.07",ANN,core5,0.07,1.3350431040657564,906,68,5-fold article-grouped outer OOF,lambda sensitivity; not selected by outer error,1.3350431040657564

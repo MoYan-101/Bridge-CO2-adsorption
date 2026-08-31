@@ -1,0 +1,2 @@
+profile,cohort,rows,papers,scientific_predictor_count,technical_indicator_count,model_matrix_width,impute_chemistry,feature_order,description
+complete8,complete295,295,34,8,0,8,False,"[""Sbet (m2g-1)"", ""Vtotal (cm3g-1)"", ""Vmicro (cm3g-1)"", ""P (bar)"", ""T (K)"", ""C (%)"", ""O (%)"", ""N (%)""]","295 chemistry-complete rows: eight inputs, no imputation"

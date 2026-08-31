@@ -1,0 +1,16 @@
+analysis_tier,model,descriptor,outer_fold,held_out_records,held_out_articles,outer_fold_article_macro_rmse_mmol_g,aggregate_article_macro_rmse_mmol_g
+homogeneous_core,dcf_sbet,reported_sbet,1,116,14,0.80185099491314848,1.3841706907194682
+homogeneous_core,dcf_sbet,reported_sbet,2,183,14,1.3919368385138051,1.3841706907194682
+homogeneous_core,dcf_sbet,reported_sbet,3,182,14,1.2488911148000068,1.3841706907194682
+homogeneous_core,dcf_sbet,reported_sbet,4,276,13,1.9005732674237354,1.3841706907194682
+homogeneous_core,dcf_sbet,reported_sbet,5,149,13,1.6322037859413716,1.3841706907194682
+homogeneous_core,dcf_vmicro,reported_vmicro,1,116,14,0.8785047416994084,1.4610731573354858
+homogeneous_core,dcf_vmicro,reported_vmicro,2,183,14,1.3355402299547383,1.4610731573354858
+homogeneous_core,dcf_vmicro,reported_vmicro,3,182,14,1.2590225839842588,1.4610731573354858
+homogeneous_core,dcf_vmicro,reported_vmicro,4,276,13,1.8989896400259065,1.4610731573354858
+homogeneous_core,dcf_vmicro,reported_vmicro,5,149,13,2.0033202768875813,1.4610731573354858
+homogeneous_core,dcf_vtotal,reported_vtotal,1,116,14,0.94698640421945723,1.4610801466215175
+homogeneous_core,dcf_vtotal,reported_vtotal,2,183,14,1.4766145192639186,1.4610801466215175
+homogeneous_core,dcf_vtotal,reported_vtotal,3,182,14,1.29168548706873,1.4610801466215175
+homogeneous_core,dcf_vtotal,reported_vtotal,4,276,13,1.9813526614848693,1.4610801466215175
+homogeneous_core,dcf_vtotal,reported_vtotal,5,149,13,1.6601427402484927,1.4610801466215175

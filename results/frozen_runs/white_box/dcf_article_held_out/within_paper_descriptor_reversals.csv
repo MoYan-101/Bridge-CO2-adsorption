@@ -1,0 +1,7 @@
+condition,descriptor,comparable_pairs,contributing_papers,reversal_pairs,reversal_fraction
+298K_1bar,Sbet (m2g-1),1561,41,489,0.31326073030108903
+298K_1bar,Vtotal (cm3g-1),1554,41,539,0.34684684684684686
+298K_1bar,Vmicro (cm3g-1),1546,41,480,0.31047865459249674
+273K_1bar,Sbet (m2g-1),1510,38,400,0.26490066225165565
+273K_1bar,Vtotal (cm3g-1),1502,38,437,0.29094540612516645
+273K_1bar,Vmicro (cm3g-1),1491,38,372,0.24949698189134809

@@ -1,0 +1,10 @@
+risk_axis,evidence,status,interpretation
+article_leakage,"outer and inner article overlap = 0",controlled,"complete source articles are absent from corresponding training partitions"
+unpenalized_model_family_risk,"median overfitting index exceeds 1 for all 9 model families at lambda_OF=0",demonstrated,"every model family requires an explicit overfitting audit"
+unpenalized_high_risk_tail,"overall mean 8.874; 95th percentile 26.247; maximum 90.483",high,"unpenalized Optuna selection can prefer configurations with severe validation-training gaps"
+penalty_mean_effect,"mean overfitting index 8.874 to 3.282 to 2.688 at lambda_OF 0; 0.005; 0.01",effective,"lambda_OF=0.01 reduces the mean selected index by 69.7 percent"
+penalty_tail_effect,"95th percentile 26.247 to 7.646 to 5.199",effective,"lambda_OF=0.01 contracts the high-risk tail by 80.2 percent"
+final_ann_accuracy,"lambda_OF=0.01 ANN article-macro RMSE = 1.614562 mmol g-1",retained,"the regularized ANN has the lowest outer held-out point error among nine models"
+final_ann_shap,"P; SBET; T contribute 62.7 percent; C/O/N contributes 20.2 percent",interpretable,"the selected regularized ANN nominates physical coordinates for the white box"
+source_count,"295 records from 34 articles",audited_domain,"outer article holdout tests cross-source transfer in the chemistry-complete domain"
+additional_penalties,"lambda_OF=0.03 and 0.07 requested",pending_extension,"stronger coefficients will locate the full penalty-accuracy plateau"

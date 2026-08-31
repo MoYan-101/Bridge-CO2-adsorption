@@ -1,0 +1,264 @@
+{
+  "coordinate_result": {
+    "C_O_N_normalized_share": [
+      0.2123698712648184,
+      0.201857957116507,
+      0.2015366419177163,
+      0.1914009734978915,
+      0.1747601071686745
+    ],
+    "attribution_penalty_lambda": [
+      0.0,
+      0.005,
+      0.01,
+      0.03,
+      0.07
+    ],
+    "attribution_scope": "ANN outer-test rows; article-balanced absolute SHAP on log1p(q) scale",
+    "attribution_snapshots": 5,
+    "explained_rows_per_snapshot": 295,
+    "fold_importance_rows": 200,
+    "global_importance_rows": 40,
+    "ordered_top_three": [
+      "P (bar)",
+      "Sbet (m2g-1)",
+      "T (K)"
+    ],
+    "top_three_by_penalty": [
+      "P (bar); Sbet (m2g-1); T (K)",
+      "P (bar); Sbet (m2g-1); T (K)",
+      "P (bar); Sbet (m2g-1); T (K)",
+      "P (bar); Sbet (m2g-1); T (K)",
+      "P (bar); Sbet (m2g-1); T (K)"
+    ],
+    "top_three_normalized_share": [
+      0.6143496729704303,
+      0.6251534360764501,
+      0.6271157619573524,
+      0.6357324439412873,
+      0.6741520109684505
+    ],
+    "total_held_out_explanations": 1475,
+    "total_record_feature_attributions": 11800
+  },
+  "interpretive_guards": {
+    "attribution_guard": "held-out SHAP nominates coordinates for the physicochemical stage; the equation and its derivatives supply the physical interpretation",
+    "cohort_guard": "complete8 metrics (295 records, 34 articles) are not directly ranked against DCF/core5 metrics (906 records, 68 articles)",
+    "lambda_role": "overfit-aware Optuna trial selection; lambda=0 diagnoses unpenalized risk and five prespecified settings trace the balance between gap contraction and article-held-out accuracy",
+    "model_claim": "the overfitting index is not minimized in isolation; lambda=0.07 is selected because it gives the best observed joint risk-accuracy balance in the tested range, and ANN has the lowest article-held-out error at that setting"
+  },
+  "overfitting_control": {
+    "index_definition": "inner_validation_article_macro_RMSE / inner_training_article_macro_RMSE",
+    "index_interpretation": "values above one indicate a validation-training generalization gap",
+    "objective": "validation_RMSE * [1 + lambda_OF * max(overfitting_index - 1, 0)]",
+    "penalty_effectiveness": [
+      {
+        "configurations_index_above_one": 43,
+        "mean_reduction_vs_unpenalized_percent": 0.0,
+        "median_reduction_vs_unpenalized_percent": 0.0,
+        "overfit_penalty_lambda": 0.0,
+        "overfitting_index_max": 90.48307005377592,
+        "overfitting_index_mean": 8.874323928458198,
+        "overfitting_index_median": 2.5625523118379534,
+        "overfitting_index_q90": 20.729883423528378,
+        "overfitting_index_q95": 26.246537785683724,
+        "q95_reduction_vs_unpenalized_percent": 0.0,
+        "selected_model_fold_configurations": 45
+      },
+      {
+        "configurations_index_above_one": 43,
+        "mean_reduction_vs_unpenalized_percent": 63.02105327294281,
+        "median_reduction_vs_unpenalized_percent": 12.733947680692237,
+        "overfit_penalty_lambda": 0.005,
+        "overfitting_index_max": 9.129446961720172,
+        "overfitting_index_mean": 3.281631517891046,
+        "overfitting_index_median": 2.236238241158139,
+        "overfitting_index_q90": 6.765342769806231,
+        "overfitting_index_q95": 7.645857721506587,
+        "q95_reduction_vs_unpenalized_percent": 70.86908077576217,
+        "selected_model_fold_configurations": 45
+      },
+      {
+        "configurations_index_above_one": 43,
+        "mean_reduction_vs_unpenalized_percent": 69.7099710549888,
+        "median_reduction_vs_unpenalized_percent": 14.564308136315507,
+        "overfit_penalty_lambda": 0.01,
+        "overfitting_index_max": 7.702578317251043,
+        "overfitting_index_mean": 2.6880352866040442,
+        "overfitting_index_median": 2.1893342969875973,
+        "overfitting_index_q90": 4.528526527615578,
+        "overfitting_index_q95": 5.198632887165793,
+        "q95_reduction_vs_unpenalized_percent": 80.19307182678621,
+        "selected_model_fold_configurations": 45
+      },
+      {
+        "configurations_index_above_one": 43,
+        "mean_reduction_vs_unpenalized_percent": 76.73491978607278,
+        "median_reduction_vs_unpenalized_percent": 30.309096663096735,
+        "overfit_penalty_lambda": 0.03,
+        "overfitting_index_max": 4.5397444046462425,
+        "overfitting_index_mean": 2.0646185803995367,
+        "overfitting_index_median": 1.785865854600568,
+        "overfitting_index_q90": 3.151465008778233,
+        "overfitting_index_q95": 3.593009266399663,
+        "q95_reduction_vs_unpenalized_percent": 86.31054009584653,
+        "selected_model_fold_configurations": 45
+      },
+      {
+        "configurations_index_above_one": 43,
+        "mean_reduction_vs_unpenalized_percent": 79.92179403092499,
+        "median_reduction_vs_unpenalized_percent": 33.536687641987314,
+        "overfit_penalty_lambda": 0.07,
+        "overfitting_index_max": 2.894085338083796,
+        "overfitting_index_mean": 1.781805036718746,
+        "overfitting_index_median": 1.703157147354334,
+        "overfitting_index_q90": 2.2933737199377715,
+        "overfitting_index_q95": 2.4588105006704164,
+        "q95_reduction_vs_unpenalized_percent": 90.63186725522486,
+        "selected_model_fold_configurations": 45
+      }
+    ],
+    "tested_penalties": [
+      0.0,
+      0.005,
+      0.01,
+      0.03,
+      0.07
+    ],
+    "unpenalized_all_nine_model_medians_above_one": true
+  },
+  "primary_result": {
+    "model_family": "ANN",
+    "negative_prediction_count": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "overfit_penalty_lambda": [
+      0.0,
+      0.005,
+      0.01,
+      0.03,
+      0.07
+    ],
+    "paper_macro_rmse": [
+      1.6126016342823208,
+      1.6265870469098451,
+      1.6145619236975377,
+      1.6110418128661792,
+      1.5450195916630107
+    ],
+    "rank_correlations_spearman": {
+      "0.005_vs_0.01": 0.9666666666666667,
+      "0.005_vs_0.03": 0.8833333333333333,
+      "0.005_vs_0.07": 0.8333333333333333,
+      "0.01_vs_0.03": 0.9333333333333332,
+      "0.01_vs_0.07": 0.9,
+      "0.03_vs_0.07": 0.9500000000000001,
+      "0_vs_0.005": 0.9833333333333333,
+      "0_vs_0.01": 0.9333333333333332,
+      "0_vs_0.03": 0.9,
+      "0_vs_0.07": 0.8499999999999999
+    },
+    "row_r2": [
+      0.8180742145353622,
+      0.8161368626612056,
+      0.82289376301434,
+      0.8410641492792755,
+      0.8425624264091186
+    ],
+    "row_rmse": [
+      2.319978291194398,
+      2.3322984569016114,
+      2.2890417798692537,
+      2.168441584298083,
+      2.1581965087748403
+    ],
+    "selection_metric": "article-macro outer-fold RMSE",
+    "working_model_reason": "best observed risk-accuracy balance across the five tested settings: the smallest high-risk validation/training-gap tail together with the lowest ANN article-macro outer-fold RMSE",
+    "working_regularized_penalty": 0.07
+  },
+  "provenance": {
+    "release_note": "Paths and manifest hashes below refer to this release. Scientific summary values are unchanged.",
+    "runs": {
+      "lambda_0": {
+        "fold_best_params_sha256": "47afc716964c3dd1db57eaf0f42aab9c54e23b8bcc4220ac82d818a77f1260c1",
+        "oof_predictions_sha256": "a9b13bf579eb20bf32241415ce26a263d1da1d14275d45451678480de0d6459d",
+        "path": "results/frozen_runs/black_box/complete8/lambda_0",
+        "run_manifest_sha256": "0c043e41bc40845d6e4ec65ce9a6f56cc32c4666c01126a49c8688d1ec316f26",
+        "summary_metrics_sha256": "b35d2b85e4a831d8ce85c2de6e12af16e66adb6bbdc1ad7c6c360e41c08b0479"
+      },
+      "lambda_0p005": {
+        "fold_best_params_sha256": "32a65e982d224c135bbe8b6b22266d57516d6faf1df43441c18ed8df09570761",
+        "oof_predictions_sha256": "851c3e82bdbc1685a2e198d7fa6c09858a658222979b7e3626cf3406ccd5163d",
+        "path": "results/frozen_runs/black_box/complete8/lambda_0p005",
+        "run_manifest_sha256": "463733843c92385306059118ecfa3f2c598657e387d5469c0b94253a9b989de1",
+        "summary_metrics_sha256": "0113c1bc47241bf2613913595ecf6288d9c5eb388388736426115096d2aa21cc"
+      },
+      "lambda_0p01": {
+        "fold_best_params_sha256": "87bc90d87137e202eec31958f3c27518b0d781fc659f536cfb86347768c232bc",
+        "oof_predictions_sha256": "f326d76106fde504318c15162d41b70469458d70eaaebf7e5d11e6ab4ca5ca98",
+        "path": "results/frozen_runs/black_box/complete8/lambda_0p01",
+        "run_manifest_sha256": "29dfeb937151e7fcd60ab04d50e450360cf4a420fec7bc8a02b73e0b3db4085e",
+        "summary_metrics_sha256": "811be1650e55bbbd51cea3c9fd9f4dce0c2afd96c493d6fc39a7a55c49a78a92"
+      },
+      "lambda_0p03": {
+        "fold_best_params_sha256": "f790f2d4c5041be4f93dc65e13ccf036a44f232816e2db9cd35b2869885520f5",
+        "oof_predictions_sha256": "50d41c97e0c06040a53c54120679a92d49ade7c0e90fac86facdfd1c3f320445",
+        "path": "results/frozen_runs/black_box/complete8/lambda_0p03",
+        "run_manifest_sha256": "635f96b94ccab515fe585e9ccb48f17a54826ec6701167b18cfbeb3b86da172c",
+        "summary_metrics_sha256": "568bac12f030f7b4b26ebc4212045881365a88fdac735daeafde1d37fd674168"
+      },
+      "lambda_0p07": {
+        "fold_best_params_sha256": "44e6213c2311a72833cf4286b9cb398e7bb8cd6cfad27aaae4492c13c7770b0c",
+        "oof_predictions_sha256": "d12a911cabb70fcf072cef9b74087e21c7d97e76bb786085083f94bbd9fd9310",
+        "path": "results/frozen_runs/black_box/complete8/lambda_0p07",
+        "run_manifest_sha256": "895c6b0e4d2310fc5d3306af73e8c017ea8c987619b9de07d91963afc88b3642",
+        "summary_metrics_sha256": "56e7ce003681ec90145fdb17168dea6d7ed8bd88cc80171c3db4e759bb63baee"
+      }
+    },
+    "shap_runs": {
+      "lambda_0": {
+        "global_importance_sha256": "ed5fdff3a4880bbdafbc1216d9ec916f82424a49378c4a5d3ef148568e35d880",
+        "oof_shap_values_sha256": "be4a36629cb4067f324b191185f2b893aec6a112331706ae583dae6efc0f5d2c",
+        "path": "results/frozen_runs/black_box/complete8_shap/lambda_0",
+        "run_manifest_sha256": "9c43b53a47553630236536be2d7e3159f3d959bbab8774050d8be05d7196f867"
+      },
+      "lambda_0p005": {
+        "global_importance_sha256": "ad0613681aa5e9871162fd0ba2338b5bd053fe60b0fa5c2f40ce0e881c35a536",
+        "oof_shap_values_sha256": "6d9bc5fbbb6313e8b301b2c4c4a4ea434d8b8a389e9b7fbea001c655de361706",
+        "path": "results/frozen_runs/black_box/complete8_shap/lambda_0p005",
+        "run_manifest_sha256": "492c05d6bdb1dd6a95b67bb17f1f093b7f1a8e9dfbaeee0625d2b5b1270f809c"
+      },
+      "lambda_0p01": {
+        "global_importance_sha256": "d6f20f1fc6305c125a122ddfaeb1bfd05f2f7b7961d0fbedbb225e2565b721d3",
+        "oof_shap_values_sha256": "e40066e724320bfa6ebc848de3c37cf67c711baaaf7cb7de2a59cafd6d68f5da",
+        "path": "results/frozen_runs/black_box/complete8_shap/lambda_0p01",
+        "run_manifest_sha256": "fe3302ea8135444b920ea1db9bfd7512d08370064fe4c710a7757ec030fc3422"
+      },
+      "lambda_0p03": {
+        "global_importance_sha256": "a6f2a6c1eea693e143d216f675daa1b77f0f6f098abf626306931185ff8c090d",
+        "oof_shap_values_sha256": "8512798750aca78de1099004420920549c1c55926785c42fee43cda4a8a0fd4f",
+        "path": "results/frozen_runs/black_box/complete8_shap/lambda_0p03",
+        "run_manifest_sha256": "3cd49e33e62b178a8beac54ab56e1dd28c228a64490feaae4aab4909f15a6d6d"
+      },
+      "lambda_0p07": {
+        "global_importance_sha256": "0947633cc07598b8df87434f31f4f7130d326b4e6c538b5261970894fd104a19",
+        "oof_shap_values_sha256": "c09228f0a4b55d3724c64736b0d0944f4af017148edb3ab660099cd2c45a12df",
+        "path": "results/frozen_runs/black_box/complete8_shap/lambda_0p07",
+        "run_manifest_sha256": "61372a50033fb8e0dd66d7a26286fd40ac00eafa1b862b603190111548507b35"
+      }
+    }
+  },
+  "scope": {
+    "articles": 34,
+    "chemistry_imputation": false,
+    "materials": 147,
+    "outer_transfer_unit": "source article",
+    "primary_profile": "complete8",
+    "records": 295,
+    "scientific_predictors": 8
+  }
+}

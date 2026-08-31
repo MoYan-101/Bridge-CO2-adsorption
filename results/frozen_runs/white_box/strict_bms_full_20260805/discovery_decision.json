@@ -1,0 +1,39 @@
+{
+  "scope": "guided_dcf_like_empirical_scaling",
+  "runtime_profile": "full",
+  "claim_eligible_runtime": true,
+  "complete_five_outer_folds": true,
+  "recovery": {
+    "bms_extended": {
+      "selected_exact_dcf_family_outer_folds": 3,
+      "main_coordinate_inclusion_outer_folds": {
+        "x_S": 4,
+        "x_P": 5,
+        "x_T": 5
+      },
+      "strong_recovery_rule": "exact affine DCF support selected in >=4/5 outer folds and each main coordinate included in >=4/5 outer folds",
+      "strong_recovery_supported": false,
+      "outer_fold_recurrence_is_not_independent_binomial_evidence": true
+    },
+    "bms_strict": {
+      "selected_exact_dcf_family_outer_folds": 5,
+      "main_coordinate_inclusion_outer_folds": {
+        "x_S": 5,
+        "x_P": 5,
+        "x_T": 5
+      },
+      "strong_recovery_rule": "exact affine DCF support selected in >=4/5 outer folds and each main coordinate included in >=4/5 outer folds",
+      "strong_recovery_supported": true,
+      "outer_fold_recurrence_is_not_independent_binomial_evidence": true
+    }
+  },
+  "extended_family_upgrade": {
+    "evaluated": true,
+    "supported": false,
+    "rule": "predeclared interaction family selected in >=4/5 outer folds and the paired extended-minus-strict article-bootstrap CI upper bound is <0",
+    "interaction_selected_outer_folds": 1,
+    "paired_ci_upper_mmol_g": 0.25044181596359594
+  },
+  "saturation_mechanism_claim_allowed": false,
+  "de_novo_universal_law_claim_allowed": false
+}

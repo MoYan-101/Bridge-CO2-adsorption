@@ -1,0 +1,70 @@
+{
+  "pairs": 198,
+  "papers": 28,
+  "paper_median_log_ratio": 0.3795520787440869,
+  "paper_median_log_ratio_ci": [
+    0.3606212522845208,
+    0.41049027603491506
+  ],
+  "paper_robust_q273_over_q298_factor": 1.4616297477541254,
+  "factor_ci": [
+    1.434220150390793,
+    1.507556722888818
+  ],
+  "leave_one_paper_out_factor_paper_macro_rmse": 0.5308010538626592,
+  "no_temperature_transfer_paper_macro_rmse": 1.6488083686069495,
+  "paper_macro_rmse_delta": -1.11800731474429,
+  "paper_macro_rmse_delta_ci": [
+    -1.2942000292856333,
+    -0.9330812039871906
+  ],
+  "relative_improvement": 0.6780698934036076,
+  "nested_black_box_comparison": {
+    "rows": 198,
+    "papers": 28,
+    "outer_folds": 5,
+    "factor_paper_macro_rmse": 0.5144118427327137,
+    "nested_black_box_paper_macro_rmse": 0.5214362749468233,
+    "factor_minus_nested_black_box_delta": -0.007024432214109533,
+    "factor_minus_nested_black_box_delta_ci": [
+      -0.06610623204966787,
+      0.05880987389649874
+    ],
+    "noninferiority_margin_10pct": 0.052143627494682335,
+    "factor_noninferior_to_nested_black_box": false,
+    "selections": [
+      {
+        "outer_fold": 1,
+        "selected_baseline": "affine",
+        "selected_inner_paper_macro_rmse": 0.5841228434546193,
+        "transfer_factor": 1.4616297477541254
+      },
+      {
+        "outer_fold": 2,
+        "selected_baseline": "extra_trees_depth_None_leaf_10",
+        "selected_inner_paper_macro_rmse": 0.5939210933661526,
+        "transfer_factor": 1.4511986329351856
+      },
+      {
+        "outer_fold": 3,
+        "selected_baseline": "random_forest_depth_None_leaf_10",
+        "selected_inner_paper_macro_rmse": 0.4529224670966643,
+        "transfer_factor": 1.4745094855263008
+      },
+      {
+        "outer_fold": 4,
+        "selected_baseline": "random_forest_depth_None_leaf_10",
+        "selected_inner_paper_macro_rmse": 0.5102991914227354,
+        "transfer_factor": 1.4717514124293785
+      },
+      {
+        "outer_fold": 5,
+        "selected_baseline": "affine",
+        "selected_inner_paper_macro_rmse": 0.585963307531021,
+        "transfer_factor": 1.4515776927255373
+      }
+    ]
+  },
+  "global_dcf_implied_q273_over_q298_at_1bar": 1.3258150647647684,
+  "matched_factor_is_independent_of_global_dcf_temperature_coefficient": true
+}

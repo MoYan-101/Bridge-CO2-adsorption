@@ -1,0 +1,25 @@
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local reruns and third-party checkout
+results/reproduced/
+external/machine-scientist/
+
+# Explicitly excluded publication/build artifacts
+figures/
+*.pdf
+*.png
+*.svg
+*.pptx
+*.docx
+*.xlsx
+*.ckpt
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.sqlite
+*.db

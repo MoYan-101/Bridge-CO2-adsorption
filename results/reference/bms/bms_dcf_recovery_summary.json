@@ -1,0 +1,45 @@
+{
+  "cohort": {
+    "articles": 68,
+    "inner_article_folds": 4,
+    "outer_article_folds": 5,
+    "records": 906
+  },
+  "extended_control": {
+    "article_macro_rmse_mmol_g": 1.5136722129574611,
+    "exact_dcf_family_outer_folds": 3,
+    "interaction_selected_outer_folds": 1,
+    "quadratic_selected_outer_folds": 0,
+    "strict_minus_extended_article_cluster_95ci_mmol_g": [
+      -0.25044181596359594,
+      -0.04374332834653166
+    ],
+    "strict_minus_extended_article_macro_rmse_mmol_g": -0.1295015215891115
+  },
+  "interpretation": "Parallel nested DCF construction and guided strict-BMS support search select the same dimensionless area-pressure-temperature equation in every article-held-out outer fold and produce identical OOF predictions after the common constrained refit.",
+  "pooled_descriptive_equation": {
+    "C_T_K": 912.747789,
+    "alpha": 0.243151,
+    "n_P": 0.509885,
+    "q_ref_mmol_g": 2.813932
+  },
+  "run_id": "dcf_like_bms_full_20260805",
+  "runtime_profile": "full",
+  "source_run": "results/frozen_runs/white_box/strict_bms_full_20260805",
+  "status": "complete",
+  "strict_recovery": {
+    "article_macro_rmse_mmol_g": 1.3841706913683496,
+    "coordinate_inclusion_outer_folds": {
+      "x_P": 5,
+      "x_S": 5,
+      "x_T": 5
+    },
+    "max_absolute_prediction_difference_mmol_g": 0.0,
+    "numerically_identical_pairs": 906,
+    "oof_prediction_pairs": 906,
+    "outer_fold_denominator": 5,
+    "row_rmse_mmol_g": 1.8841754257604733,
+    "selected_exact_dcf_family_outer_folds": 5,
+    "selected_support": "x_S+x_P+x_T"
+  }
+}

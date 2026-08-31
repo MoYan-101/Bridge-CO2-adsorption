@@ -1,0 +1,365 @@
+{
+  "active_tables": {
+    "five_setting_core5_accuracy_bridge": "results/reference/supporting_core5/black_box_core5_9x5_accuracy_bridge.csv",
+    "five_setting_core5_coordinate_summary": "results/reference/supporting_core5/black_box_core5_5lambda_coordinate_share_summary.csv",
+    "five_setting_core5_model_metrics": "results/reference/supporting_core5/black_box_core5_9x5_model_metrics.csv",
+    "five_setting_core5_paired_intervals": "results/reference/supporting_core5/black_box_core5_9x5_paired_article_bootstrap.csv",
+    "five_setting_core5_shap": "results/reference/supporting_core5/black_box_core5_5lambda_shap_stability.csv",
+    "three_setting_chemistry_counts": "results/reference/supporting_core5/black_box_chemistry_3lambda_interval_counts.csv",
+    "three_setting_chemistry_intervals": "results/reference/supporting_core5/black_box_chemistry_3lambda_intervals.csv"
+  },
+  "analysis_scopes": {
+    "chemistry_controls": {
+      "lambda_OF_settings": [
+        0.0,
+        0.005,
+        0.01
+      ],
+      "number_of_settings": 3,
+      "scope_note": "Only these three all-profile runs contain chemistry-bearing profiles and matched chemistry contrasts."
+    },
+    "core5_model_and_shap": {
+      "articles_per_setting": 68,
+      "lambda_OF_settings": [
+        0.0,
+        0.005,
+        0.01,
+        0.03,
+        0.07
+      ],
+      "number_of_settings": 5,
+      "records_per_setting": 906
+    }
+  },
+  "artifact_role": "supporting five-setting core5 model and SHAP sensitivity plus three-setting chemistry controls",
+  "bootstrap_replicates": 2000,
+  "compatibility_tables": {
+    "five_setting_core5_coordinate_summary": "results/reference/supporting_core5/black_box_core5_5lambda_coordinate_share_summary.csv",
+    "five_setting_core5_shap": "results/reference/supporting_core5/black_box_core5_5lambda_shap_stability.csv",
+    "three_setting_chemistry_counts": "results/reference/supporting_core5/black_box_chemistry_3lambda_interval_counts.csv",
+    "three_setting_chemistry_intervals": "results/reference/supporting_core5/black_box_chemistry_3lambda_intervals.csv"
+  },
+  "core5_runs": {
+    "0.0": {
+      "contrasts_available_in_source_run": true,
+      "fold_best_params_sha256": "0fd0cb337027df0db153d1be6d8bbed4f2a991b971a54e03c46a86ca0464a2bb",
+      "fold_registry_sha256": "4c7348846ca6dfe1da1f1e892b73e5027c63f87e55395aedc917c85a1fe601a7",
+      "oof_predictions_sha256": "4dcac6c5602f62311b90d245e894f72622cab8a3f6a722581b3cc28c03911271",
+      "paired_core_906_sha256": "97c655bc556b1321a23adf522c600d793527bf4307ad77470ffb0a5c13df6be7",
+      "path": "historical_run_id:20260803_235738_all9_overfit_alpha_0",
+      "profiles": [
+        "core5"
+      ],
+      "run_manifest_sha256": "42f3f5ac6f6a9f5bfa8d663e24810f3a46b98cc587780339b77f51d8be22314a",
+      "source_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070"
+    },
+    "0.005": {
+      "contrasts_available_in_source_run": true,
+      "fold_best_params_sha256": "92087e92dfbbd2b6856f369295893706cbd383bcb0019c0e15151e0e582b211b",
+      "fold_registry_sha256": "4c7348846ca6dfe1da1f1e892b73e5027c63f87e55395aedc917c85a1fe601a7",
+      "oof_predictions_sha256": "d077cdd33d8c6c1d4b71c75759f2c48d6e14e484fb8e761bc281597c417b4366",
+      "paired_core_906_sha256": "97c655bc556b1321a23adf522c600d793527bf4307ad77470ffb0a5c13df6be7",
+      "path": "historical_run_id:20260803_235738_all9_overfit_alpha_0.005",
+      "profiles": [
+        "core5"
+      ],
+      "run_manifest_sha256": "b9bb623f199222c2edfdb02df00dec908ee9d2571018b7d1340f5909f62514e1",
+      "source_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070"
+    },
+    "0.01": {
+      "contrasts_available_in_source_run": true,
+      "fold_best_params_sha256": "d0e4e527feb8b27f4fc5ed682404dd315c93ba5464e3b0d5cb57576dece21fcd",
+      "fold_registry_sha256": "4c7348846ca6dfe1da1f1e892b73e5027c63f87e55395aedc917c85a1fe601a7",
+      "oof_predictions_sha256": "401ec07bb2990224299e9153e598fdd8d0c63d03641b2335794abe785c8cf3b3",
+      "paired_core_906_sha256": "97c655bc556b1321a23adf522c600d793527bf4307ad77470ffb0a5c13df6be7",
+      "path": "historical_run_id:20260803_235738_all9_overfit_alpha_0.01",
+      "profiles": [
+        "core5"
+      ],
+      "run_manifest_sha256": "e2be34a4141c28895b0e226b1b6d2a5f321b247dd94bcc0beaf8236a8485e519",
+      "source_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070"
+    },
+    "0.03": {
+      "contrasts": [],
+      "fold_best_params_sha256": "a8ac4c26d01b048c60d6aee4503050c1f048eb0c6ac647ef2c5e0033290069f0",
+      "fold_registry_sha256": "4c7348846ca6dfe1da1f1e892b73e5027c63f87e55395aedc917c85a1fe601a7",
+      "oof_predictions_sha256": "b295fc8042a4b9c0030c65bb46da8a46fca4706f476704caf553a2fa58addf0e",
+      "paired_core_906_sha256": "97c655bc556b1321a23adf522c600d793527bf4307ad77470ffb0a5c13df6be7",
+      "path": "historical_run_id:paired_chemistry_20260805_core5_all9_alpha_0.03_merged",
+      "profiles": [
+        "core5"
+      ],
+      "run_manifest_sha256": "7c66bb3a07e5cbca4213a327ddc5e6724b2d81b8787a0c8164f4ca2c0affe550",
+      "source_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070"
+    },
+    "0.07": {
+      "contrasts": [],
+      "fold_best_params_sha256": "af7f5b04baf62ba709064fb6e264fd83de73b7dd996e02d811c191a0ed831132",
+      "fold_registry_sha256": "4c7348846ca6dfe1da1f1e892b73e5027c63f87e55395aedc917c85a1fe601a7",
+      "oof_predictions_sha256": "b3156a15c3e3d0e38d93ed607a7878333546de909f4ddc3699dbd1fd05baf5c0",
+      "paired_core_906_sha256": "97c655bc556b1321a23adf522c600d793527bf4307ad77470ffb0a5c13df6be7",
+      "path": "historical_run_id:paired_chemistry_20260805_core5_all9_alpha_0.07_merged",
+      "profiles": [
+        "core5"
+      ],
+      "run_manifest_sha256": "1f61233ea9bf840479d1c2f346be7690809bc0f0ea60883bca061803f9744275",
+      "source_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070"
+    }
+  },
+  "interpretive_guards": {
+    "all_ann_shap": "ANN refit on the training articles within each outer fold; only records from the held-out articles were explained",
+    "all_black_box_predictions": "five-fold cross-validation with complete source articles held out from the corresponding training fold",
+    "chemistry_interval_rule": {
+      "crosses_zero": "95% CI includes zero",
+      "improve": "95% CI entirely below zero",
+      "worsen": "95% CI entirely above zero"
+    },
+    "chemistry_scope": "chemistry contrasts only: lambda=0, 0.005, and 0.01; core5-only lambda=0.03 and 0.07 runs contain no chemistry-bearing profiles or contrasts",
+    "cohort_role": "core5/DCF use 906 records from 68 articles; their errors are not directly ranked against the primary complete8 cohort of 295 records from 34 articles",
+    "core5_penalty_range": "model sweep only: lambda=0, 0.005, 0.01, 0.03, and 0.07",
+    "lambda_role": "prespecified sensitivity coefficient; never selected using outer-test error",
+    "supporting_shap_scope": "five-setting core5 ANN SHAP at lambda=0, 0.005, 0.01, 0.03, and 0.07; 906 held-out record explanations and 4,530 additive values per setting, for 4,530 explanations and 22,650 additive values in total"
+  },
+  "key_results": {
+    "ann_core5_article_averaged_rmse": {
+      "0.0": 1.443644197630823,
+      "0.005": 1.3058155024359377,
+      "0.01": 1.290297298589003,
+      "0.03": 1.549722531752343,
+      "0.07": 1.3350431040657564
+    },
+    "ann_core5_rmse": {
+      "0.0": 1.443644197630823,
+      "0.005": 1.3058155024359377,
+      "0.01": 1.290297298589003,
+      "0.03": 1.549722531752343,
+      "0.07": 1.3350431040657564
+    },
+    "chemistry_interval_counts": [
+      {
+        "contrast": "A_total_chemistry_and_missingness",
+        "crosses_zero": 13,
+        "improve": 0,
+        "total_intervals": 27,
+        "worsen": 14
+      },
+      {
+        "contrast": "C_chemistry_beyond_missingness",
+        "crosses_zero": 17,
+        "improve": 1,
+        "total_intervals": 27,
+        "worsen": 9
+      },
+      {
+        "contrast": "D_measured_complete_case_chemistry",
+        "crosses_zero": 25,
+        "improve": 1,
+        "total_intervals": 27,
+        "worsen": 1
+      }
+    ],
+    "condition_only_article_averaged_rmse": 1.6839459206406122,
+    "coordinate_combined_share": {
+      "0.0": 0.6571338725013671,
+      "0.005": 0.6690665497422831,
+      "0.01": 0.6775841085531621,
+      "0.03": 0.6460412114811716,
+      "0.07": 0.6803870486967778
+    },
+    "dcf_article_averaged_rmse": 1.3841706907194682,
+    "dcf_minus_ann_core5": {
+      "0.0": {
+        "bootstrap_replicates": 2000,
+        "ci_95_high": 0.1254387100972651,
+        "ci_95_low": -0.2612382705881495,
+        "estimate": -0.05947350691135463,
+        "papers": 68,
+        "papers_a_better": 34,
+        "papers_b_better": 34,
+        "papers_tied": 0,
+        "seed": 20260711
+      },
+      "0.005": {
+        "bootstrap_replicates": 2000,
+        "ci_95_high": 0.22243759494273535,
+        "ci_95_low": -0.05469738614897771,
+        "estimate": 0.07835518828353051,
+        "papers": 68,
+        "papers_a_better": 33,
+        "papers_b_better": 35,
+        "papers_tied": 0,
+        "seed": 20260711
+      },
+      "0.01": {
+        "bootstrap_replicates": 2000,
+        "ci_95_high": 0.27383881024006423,
+        "ci_95_low": -0.0620736495563569,
+        "estimate": 0.09387339213046478,
+        "papers": 68,
+        "papers_a_better": 31,
+        "papers_b_better": 37,
+        "papers_tied": 0,
+        "seed": 20260711
+      },
+      "0.03": {
+        "bootstrap_replicates": 2000,
+        "ci_95_high": 0.08108686017673108,
+        "ci_95_low": -0.4783538019473274,
+        "estimate": -0.16555184103287496,
+        "papers": 68,
+        "papers_a_better": 33,
+        "papers_b_better": 35,
+        "papers_tied": 0,
+        "seed": 20260711
+      },
+      "0.07": {
+        "bootstrap_replicates": 2000,
+        "ci_95_high": 0.20927755432091782,
+        "ci_95_low": -0.0872551675785176,
+        "estimate": 0.04912758665371147,
+        "papers": 68,
+        "papers_a_better": 31,
+        "papers_b_better": 37,
+        "papers_tied": 0,
+        "seed": 20260711
+      }
+    }
+  },
+  "metric_definitions": {
+    "article_averaged_rmse": "RMSE calculated separately within each held-out source article and then averaged with equal weight for every article.",
+    "overall_article_held_out_r2": "R2 calculated after combining predictions for all records from the five outer folds, with complete source articles excluded from the corresponding training fold."
+  },
+  "primary_black_box_summary": "results/reference/black_box/black_box_complete8_summary.json",
+  "release_scope": "Only active compact summary tables are distributed; historical run directories are represented by run identifiers and are not included.",
+  "retired_legacy_snapshots": {
+    "directory": "historical_run_id:retired_black_box_results_20260821",
+    "files": [
+      "black_box_9x3_accuracy_bridge.csv",
+      "black_box_9x3_paired_article_bootstrap.csv",
+      "black_box_9x3_summary.json"
+    ],
+    "reason": "Superseded three-setting snapshots retained for provenance; not active evidence sources."
+  },
+  "runs": {
+    "0.0": {
+      "fold_best_params_sha256": "0fd0cb337027df0db153d1be6d8bbed4f2a991b971a54e03c46a86ca0464a2bb",
+      "fold_registry_sha256": "4c7348846ca6dfe1da1f1e892b73e5027c63f87e55395aedc917c85a1fe601a7",
+      "oof_predictions_sha256": "4dcac6c5602f62311b90d245e894f72622cab8a3f6a722581b3cc28c03911271",
+      "paired_core_906_sha256": "97c655bc556b1321a23adf522c600d793527bf4307ad77470ffb0a5c13df6be7",
+      "path": "historical_run_id:20260803_235738_all9_overfit_alpha_0",
+      "run_manifest_sha256": "42f3f5ac6f6a9f5bfa8d663e24810f3a46b98cc587780339b77f51d8be22314a",
+      "source_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070"
+    },
+    "0.005": {
+      "fold_best_params_sha256": "92087e92dfbbd2b6856f369295893706cbd383bcb0019c0e15151e0e582b211b",
+      "fold_registry_sha256": "4c7348846ca6dfe1da1f1e892b73e5027c63f87e55395aedc917c85a1fe601a7",
+      "oof_predictions_sha256": "d077cdd33d8c6c1d4b71c75759f2c48d6e14e484fb8e761bc281597c417b4366",
+      "paired_core_906_sha256": "97c655bc556b1321a23adf522c600d793527bf4307ad77470ffb0a5c13df6be7",
+      "path": "historical_run_id:20260803_235738_all9_overfit_alpha_0.005",
+      "run_manifest_sha256": "b9bb623f199222c2edfdb02df00dec908ee9d2571018b7d1340f5909f62514e1",
+      "source_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070"
+    },
+    "0.01": {
+      "fold_best_params_sha256": "d0e4e527feb8b27f4fc5ed682404dd315c93ba5464e3b0d5cb57576dece21fcd",
+      "fold_registry_sha256": "4c7348846ca6dfe1da1f1e892b73e5027c63f87e55395aedc917c85a1fe601a7",
+      "oof_predictions_sha256": "401ec07bb2990224299e9153e598fdd8d0c63d03641b2335794abe785c8cf3b3",
+      "paired_core_906_sha256": "97c655bc556b1321a23adf522c600d793527bf4307ad77470ffb0a5c13df6be7",
+      "path": "historical_run_id:20260803_235738_all9_overfit_alpha_0.01",
+      "run_manifest_sha256": "e2be34a4141c28895b0e226b1b6d2a5f321b247dd94bcc0beaf8236a8485e519",
+      "source_sha256": "c710ca584c217b459697c62ea54dc24872ddcf19d308e89a8c9c447ecbdce070"
+    }
+  },
+  "seed": 20260711,
+  "shap_evidence_counts": {
+    "additive_values_per_setting": 4530,
+    "records_explained_per_setting": 906,
+    "settings": 5,
+    "total_additive_values": 22650,
+    "total_record_explanations": 4530
+  },
+  "shap_runs": {
+    "0.0": {
+      "additive_values": 4530,
+      "explained_records": 906,
+      "fold_importance_sha256": "6e2b1be77dbcd1d966c86fd89e1d43d0c009547da730f5c4bc683cca2d06dc43",
+      "global_importance_sha256": "8e41d5f97c5d76f7789578eafde0c11f5a7f296e0816d277e2abeb72f51ef617",
+      "observed_global_top_three": [
+        "P (bar)",
+        "Sbet (m2g-1)",
+        "T (K)"
+      ],
+      "oof_shap_predictions_sha256": "5f3a0ec60db65fa9d971ee7ed9c802b007add523f811a9976af8add92ccf9730",
+      "path": "historical_run_id:paired_chemistry_shap_20260803_235738_all9_overfit_alpha_0_ANN_core5",
+      "run_manifest_sha256": "7b0e10830ed6b8aa868ed5f9e0d9c45a61d2742c7dca4bc9e386170225ce8445",
+      "source_run": "historical_run_id:20260803_235738_all9_overfit_alpha_0"
+    },
+    "0.005": {
+      "additive_values": 4530,
+      "explained_records": 906,
+      "fold_importance_sha256": "1689864b7cfb05199bb5435901a26038615828a71aaed690eae4310a71e4d507",
+      "global_importance_sha256": "2bb02a0f01c4ec27eb3cdca862381729e5e6fd3e1d7370ca71fd0cf94b260059",
+      "observed_global_top_three": [
+        "Sbet (m2g-1)",
+        "P (bar)",
+        "T (K)"
+      ],
+      "oof_shap_predictions_sha256": "1c0f7bce58b5d4246fa1ed67ad27c612683f5735426c34f8992238c8a74c5a92",
+      "path": "historical_run_id:paired_chemistry_shap_20260803_235738_all9_overfit_alpha_0.005_ANN_core5",
+      "run_manifest_sha256": "fe783ddd9ec24b972f5146fa34fcc4b02feb1c2c272e39940e53dd71b39af2eb",
+      "source_run": "historical_run_id:20260803_235738_all9_overfit_alpha_0.005"
+    },
+    "0.01": {
+      "additive_values": 4530,
+      "explained_records": 906,
+      "fold_importance_sha256": "55818f0ce9b9acdc67a8c756a58c882adfdd00754b57206c10e287b9b6621908",
+      "global_importance_sha256": "1a20bc101ffa7897dcc009be617fc6640ee8d26f3aaa92ff3d79d595b2ed9ccd",
+      "observed_global_top_three": [
+        "Sbet (m2g-1)",
+        "P (bar)",
+        "T (K)"
+      ],
+      "oof_shap_predictions_sha256": "2536d06c7c495b863b702285e3b27f3a521046a80c8f1cfd901d9c27365129fd",
+      "path": "historical_run_id:paired_chemistry_shap_20260803_235738_all9_overfit_alpha_0.01_ANN_core5",
+      "run_manifest_sha256": "edf83e248c6499b9e59251d1b51f7c073cb455cbc066b13d324207839a04f578",
+      "source_run": "historical_run_id:20260803_235738_all9_overfit_alpha_0.01"
+    },
+    "0.03": {
+      "additive_values": 4530,
+      "explained_records": 906,
+      "fold_importance_sha256": "744a98199aca8718e94a5fe1ef9cc8e3ff9326384d0a575800694fbdcc4133dc",
+      "global_importance_sha256": "2cf9584bca9391ba48b516109bee4243b1ff6e56cc62f4336935e3b2bf0b07de",
+      "observed_global_top_three": [
+        "P (bar)",
+        "T (K)",
+        "Sbet (m2g-1)"
+      ],
+      "oof_shap_predictions_sha256": "edbae0b2c8b37694b83950544b6fa3e3131077b9087feef77bae7ddd8cb872e2",
+      "path": "historical_run_id:paired_chemistry_shap_20260805_core5_all9_alpha_0.03_merged_ANN_core5",
+      "run_manifest_sha256": "00931e1019d4d330e50f343f13940eb1c6352e69cfc52d6b9ce5da430c532994",
+      "source_run": "historical_run_id:20260805_core5_all9_alpha_0.03_merged"
+    },
+    "0.07": {
+      "additive_values": 4530,
+      "explained_records": 906,
+      "fold_importance_sha256": "6359dd6a088e181d3eca63ea8994489f77aed507e4fc8a16eb25bb11def44eae",
+      "global_importance_sha256": "417ce579ac380b3e2bbaea7a9e29b57c875670aff38aa6ba4d19aababc1ddd3d",
+      "observed_global_top_three": [
+        "Sbet (m2g-1)",
+        "T (K)",
+        "P (bar)"
+      ],
+      "oof_shap_predictions_sha256": "0d5544c631ed6431312c17d142ae15c5f68d4ad6e70dc23ad9272773a2193920",
+      "path": "historical_run_id:paired_chemistry_shap_20260805_core5_all9_alpha_0.07_merged_ANN_core5",
+      "run_manifest_sha256": "c52f7802cd0840425e209fcff0ab926ce7690900c2f2661e485dc0d430ed0997",
+      "source_run": "historical_run_id:20260805_core5_all9_alpha_0.07_merged"
+    }
+  },
+  "white_box": {
+    "model_metrics_sha256": "a39b80681956ca1aade7ba4f6c100708b2643b2e8b95e3a57c6741c8f76e7f83",
+    "paper_grouped_oof_predictions_sha256": "2dac721850c47387092f5f6d12200f53630fef0e39a297833e5636c03df9587b",
+    "papers": 68,
+    "path": "results/frozen_runs/white_box/dcf_article_held_out",
+    "rows": 906
+  },
+  "white_fold_registry_sha256": "a2513fc04e4c91f145d0f3493276c8eb9985809a238db905ef604bab75e76a41"
+}

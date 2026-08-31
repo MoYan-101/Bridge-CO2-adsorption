@@ -1,0 +1,5 @@
+analysis_tier,comparison,descriptor_a,descriptor_b,article_macro_rmse_delta_mmol_g,article_cluster_95ci_low_mmol_g,article_cluster_95ci_high_mmol_g,negative_favors_reported_sbet,strict_advantage_supported
+homogeneous_core,dcf_sbet_minus_dcf_vmicro,reported_sbet,reported_vmicro,-0.076902466616017323,-0.19570125480284786,0.010732077743847235,True,False
+homogeneous_core,dcf_sbet_minus_dcf_vtotal,reported_sbet,reported_vtotal,-0.076909455902049242,-0.12558669735707498,-0.022899023736787556,True,True
+broad_sensitivity,dcf_sbet_minus_dcf_vmicro,reported_sbet,reported_vmicro,-0.12895720208487113,-0.2383369978844837,-0.034033159475708924,True,True
+broad_sensitivity,dcf_sbet_minus_dcf_vtotal,reported_sbet,reported_vtotal,-0.12385694112364894,-0.18118910353091483,-0.069511110764363671,True,True
